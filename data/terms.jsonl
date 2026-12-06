@@ -1,0 +1,818 @@
+{"id":"TJ-W-001","kind":"word","text":"󰀅󰀏","form_ids":["PS-000006","PS-000016"],"reading":"ȶa:p⁷ ɕi³","gloss_zh":"甲子","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-002","kind":"word","text":"󰀆󰀐","form_ids":["PS-000007","PS-000017"],"reading":"ʔjət⁷ su³","gloss_zh":"乙丑","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-003","kind":"word","text":"󰀇󰀑","form_ids":["PS-000008","PS-000018"],"reading":"pjeŋ³ ji²","gloss_zh":"丙寅","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-004","kind":"word","text":"󰀈󰀒","form_ids":["PS-000009","PS-000019"],"reading":"tjeŋ¹ ma:u⁴","gloss_zh":"丁卯","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-005","kind":"word","text":"󰀉󰀓","form_ids":["PS-000010","PS-000020"],"reading":"mu⁶ sən²","gloss_zh":"戊辰","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-006","kind":"word","text":"󰀊󰀔","form_ids":["PS-000011","PS-000021"],"reading":"ȶi¹ ɕi⁴","gloss_zh":"己巳","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-007","kind":"word","text":"󰀋󰀕","form_ids":["PS-000012","PS-000022"],"reading":"qeŋ¹ ŋo²","gloss_zh":"庚午","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-008","kind":"word","text":"󰀌󰀖","form_ids":["PS-000013","PS-000023"],"reading":"ɕən¹ mi⁶","gloss_zh":"辛未","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-009","kind":"word","text":"󰀍󰀗","form_ids":["PS-000014","PS-000024"],"reading":"ȵum² sən¹","gloss_zh":"壬申","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-010","kind":"word","text":"󰀎󰀘","form_ids":["PS-000015","PS-000025"],"reading":"ȶui⁵ ju²","gloss_zh":"癸酉","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-011","kind":"word","text":"󰀅󰀙","form_ids":["PS-000006","PS-000026"],"reading":"ȶa:p⁷ hət⁷","gloss_zh":"甲戌","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-012","kind":"word","text":"󰀆󰀚","form_ids":["PS-000007","PS-000027"],"reading":"ʔjət⁷ ʁa:i³","gloss_zh":"乙亥","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-013","kind":"word","text":"󰀇󰀏","form_ids":["PS-000008","PS-000016"],"reading":"pjeŋ³ ɕi³","gloss_zh":"丙子","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-014","kind":"word","text":"󰀈󰀐","form_ids":["PS-000009","PS-000017"],"reading":"tjeŋ¹ su³","gloss_zh":"丁丑","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-015","kind":"word","text":"󰀉󰀑","form_ids":["PS-000010","PS-000018"],"reading":"mu⁶ ji²","gloss_zh":"戊寅","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-016","kind":"word","text":"󰀊󰀒","form_ids":["PS-000011","PS-000019"],"reading":"ȶi¹ ma:u⁴","gloss_zh":"己卯","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-017","kind":"word","text":"󰀋󰀓","form_ids":["PS-000012","PS-000020"],"reading":"qeŋ¹ sən²","gloss_zh":"庚辰","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-018","kind":"word","text":"󰀌󰀔","form_ids":["PS-000013","PS-000021"],"reading":"ɕən¹ ɕi⁴","gloss_zh":"辛巳","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-019","kind":"word","text":"󰀍󰀕","form_ids":["PS-000014","PS-000022"],"reading":"ȵum² ŋo²","gloss_zh":"壬午","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-020","kind":"word","text":"󰀎󰀖","form_ids":["PS-000015","PS-000023"],"reading":"ȶui⁵ mi⁶","gloss_zh":"癸未","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-021","kind":"word","text":"󰀅󰀗","form_ids":["PS-000006","PS-000024"],"reading":"ȶa:p⁷ sən¹","gloss_zh":"甲申","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-022","kind":"word","text":"󰀆󰀘","form_ids":["PS-000007","PS-000025"],"reading":"ʔjət⁷ ju²","gloss_zh":"乙酉","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-023","kind":"word","text":"󰀇󰀙","form_ids":["PS-000008","PS-000026"],"reading":"pjeŋ³ hət⁷","gloss_zh":"丙戌","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-024","kind":"word","text":"󰀈󰀚","form_ids":["PS-000009","PS-000027"],"reading":"tjeŋ¹ ʁa:i³","gloss_zh":"丁亥","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-025","kind":"word","text":"󰀉󰀏","form_ids":["PS-000010","PS-000016"],"reading":"mu⁶ ɕi³","gloss_zh":"戊子","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-026","kind":"word","text":"󰀊󰀐","form_ids":["PS-000011","PS-000017"],"reading":"ȶi¹ su³","gloss_zh":"己丑","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-027","kind":"word","text":"󰀋󰀑","form_ids":["PS-000012","PS-000018"],"reading":"qeŋ¹ ji²","gloss_zh":"庚寅","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-028","kind":"word","text":"󰀌󰀒","form_ids":["PS-000013","PS-000019"],"reading":"ɕən¹ ma:u⁴","gloss_zh":"辛卯","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-029","kind":"word","text":"󰀍󰀓","form_ids":["PS-000014","PS-000020"],"reading":"ȵum² sən²","gloss_zh":"壬辰","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-030","kind":"word","text":"󰀎󰀔","form_ids":["PS-000015","PS-000021"],"reading":"ȶui⁵ ɕi⁴","gloss_zh":"癸巳","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-031","kind":"word","text":"󰀅󰀕","form_ids":["PS-000006","PS-000022"],"reading":"ȶa:p⁷ ŋo²","gloss_zh":"甲午","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-032","kind":"word","text":"󰀆󰀖","form_ids":["PS-000007","PS-000023"],"reading":"ʔjət⁷ mi⁶","gloss_zh":"乙未","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-033","kind":"word","text":"󰀇󰀗","form_ids":["PS-000008","PS-000024"],"reading":"pjeŋ³ sən¹","gloss_zh":"丙申","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-034","kind":"word","text":"󰀈󰀘","form_ids":["PS-000009","PS-000025"],"reading":"tjeŋ¹ ju²","gloss_zh":"丁酉","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-035","kind":"word","text":"󰀉󰀙","form_ids":["PS-000010","PS-000026"],"reading":"mu⁶ hət⁷","gloss_zh":"戊戌","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-036","kind":"word","text":"󰀊󰀚","form_ids":["PS-000011","PS-000027"],"reading":"ȶi¹ ʁa:i³","gloss_zh":"己亥","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-037","kind":"word","text":"󰀋󰀏","form_ids":["PS-000012","PS-000016"],"reading":"qeŋ¹ ɕi³","gloss_zh":"庚子","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-038","kind":"word","text":"󰀌󰀐","form_ids":["PS-000013","PS-000017"],"reading":"ɕən¹ su³","gloss_zh":"辛丑","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-039","kind":"word","text":"󰀍󰀑","form_ids":["PS-000014","PS-000018"],"reading":"ȵum² ji²","gloss_zh":"壬寅","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-040","kind":"word","text":"󰀎󰀒","form_ids":["PS-000015","PS-000019"],"reading":"ȶui⁵ ma:u⁴","gloss_zh":"癸卯","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-041","kind":"word","text":"󰀅󰀓","form_ids":["PS-000006","PS-000020"],"reading":"ȶa:p⁷ sən²","gloss_zh":"甲辰","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-042","kind":"word","text":"󰀆󰀔","form_ids":["PS-000007","PS-000021"],"reading":"ʔjət⁷ ɕi⁴","gloss_zh":"乙巳","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-043","kind":"word","text":"󰀇󰀕","form_ids":["PS-000008","PS-000022"],"reading":"pjeŋ³ ŋo²","gloss_zh":"丙午","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-044","kind":"word","text":"󰀈󰀖","form_ids":["PS-000009","PS-000023"],"reading":"tjeŋ¹ mi⁶","gloss_zh":"丁未","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-045","kind":"word","text":"󰀉󰀗","form_ids":["PS-000010","PS-000024"],"reading":"mu⁶ sən¹","gloss_zh":"戊申","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-046","kind":"word","text":"󰀊󰀘","form_ids":["PS-000011","PS-000025"],"reading":"ȶi¹ ju²","gloss_zh":"己酉","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-047","kind":"word","text":"󰀋󰀙","form_ids":["PS-000012","PS-000026"],"reading":"qeŋ¹ hət⁷","gloss_zh":"庚戌","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-048","kind":"word","text":"󰀌󰀚","form_ids":["PS-000013","PS-000027"],"reading":"ɕən¹ ʁa:i³","gloss_zh":"辛亥","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-049","kind":"word","text":"󰀍󰀏","form_ids":["PS-000014","PS-000016"],"reading":"ȵum² ɕi³","gloss_zh":"壬子","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-050","kind":"word","text":"󰀎󰀐","form_ids":["PS-000015","PS-000017"],"reading":"ȶui⁵ su³","gloss_zh":"癸丑","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-051","kind":"word","text":"󰀅󰀑","form_ids":["PS-000006","PS-000018"],"reading":"ȶa:p⁷ ji²","gloss_zh":"甲寅","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-052","kind":"word","text":"󰀆󰀒","form_ids":["PS-000007","PS-000019"],"reading":"ʔjət⁷ ma:u⁴","gloss_zh":"乙卯","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-053","kind":"word","text":"󰀇󰀓","form_ids":["PS-000008","PS-000020"],"reading":"pjeŋ³ sən²","gloss_zh":"丙辰","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-054","kind":"word","text":"󰀈󰀔","form_ids":["PS-000009","PS-000021"],"reading":"tjeŋ¹ ɕi⁴","gloss_zh":"丁巳","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-055","kind":"word","text":"󰀉󰀕","form_ids":["PS-000010","PS-000022"],"reading":"mu⁶ ŋo²","gloss_zh":"戊午","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-056","kind":"word","text":"󰀊󰀖","form_ids":["PS-000011","PS-000023"],"reading":"ȶi¹ mi⁶","gloss_zh":"己未","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-057","kind":"word","text":"󰀋󰀗","form_ids":["PS-000012","PS-000024"],"reading":"qeŋ¹ sən¹","gloss_zh":"庚申","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-058","kind":"word","text":"󰀌󰀘","form_ids":["PS-000013","PS-000025"],"reading":"ɕən¹ ju²","gloss_zh":"辛酉","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-059","kind":"word","text":"󰀍󰀙","form_ids":["PS-000014","PS-000026"],"reading":"ȵum² hət⁷","gloss_zh":"壬戌","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-060","kind":"word","text":"󰀎󰀚","form_ids":["PS-000015","PS-000027"],"reading":"ȶui⁵ ʁa:i³","gloss_zh":"癸亥","reading_status":"据本页注音对照","input_ready":true}
+{"id":"TJ-W-061","kind":"word","text":"󰁃","form_ids":["PS-000068"],"reading":"sup⁸ʔjət⁷","gloss_zh":"十一","reading_status":null,"input_ready":true}
+{"id":"TJ-W-062","kind":"word","text":"󰁄","form_ids":["PS-000069"],"reading":"sup⁸ȵi⁶","gloss_zh":"十二","reading_status":null,"input_ready":true}
+{"id":"TJ-W-063","kind":"word","text":"󰁅","form_ids":["PS-000070"],"reading":"qam⁵ mok⁸ qa:u¹","gloss_zh":"角木蛟","reading_status":null,"input_ready":true}
+{"id":"TJ-W-064","kind":"word","text":"󰁆","form_ids":["PS-000071"],"reading":"qam⁵ ȶum¹ ljoŋ²","gloss_zh":"亢金龙","reading_status":null,"input_ready":true}
+{"id":"TJ-W-065","kind":"word","text":"󰁇","form_ids":["PS-000072"],"reading":"ti² thu³ lok⁸","gloss_zh":"氐土貉","reading_status":null,"input_ready":true}
+{"id":"TJ-W-066","kind":"word","text":"󰁈","form_ids":["PS-000073"],"reading":"ha:k⁸ ȵət⁸ thu⁵","gloss_zh":"房日兔","reading_status":null,"input_ready":true}
+{"id":"TJ-W-067","kind":"word","text":"󰁉","form_ids":["PS-000074"],"reading":"ɕum¹ ȵət⁸ ʔu¹","gloss_zh":"心月狐","reading_status":null,"input_ready":true}
+{"id":"TJ-W-068","kind":"word","text":"󰁊","form_ids":["PS-000075"],"reading":"ȵi⁴ fa³ hu³","gloss_zh":"尾火虎","reading_status":null,"input_ready":true}
+{"id":"TJ-W-069","kind":"word","text":"󰁋","form_ids":["PS-000076"],"reading":"ȶu³ sui³ peu⁵","gloss_zh":"箕水豹","reading_status":null,"input_ready":true}
+{"id":"TJ-W-070","kind":"word","text":"󰁌","form_ids":["PS-000077"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"奎木狼","reading_status":null,"input_ready":true}
+{"id":"TJ-W-071","kind":"word","text":"󰁍","form_ids":["PS-000078"],"reading":"loi² ȶum¹ qau³","gloss_zh":"娄金狗","reading_status":null,"input_ready":true}
+{"id":"TJ-W-072","kind":"word","text":"󰁎","form_ids":["PS-000079"],"reading":"ŋwet⁸ thu³ ti⁶","gloss_zh":"胃土雉","reading_status":null,"input_ready":true}
+{"id":"TJ-W-073","kind":"word","text":"󰁏","form_ids":["PS-000080"],"reading":"ŋa² ȵot⁸ ȶi¹","gloss_zh":"昴日鸡","reading_status":null,"input_ready":true}
+{"id":"TJ-W-074","kind":"word","text":"󰁐","form_ids":["PS-000081"],"reading":"piət⁸ ȵot⁸ ʔu¹","gloss_zh":"毕月乌","reading_status":null,"input_ready":true}
+{"id":"TJ-W-075","kind":"word","text":"󰁑","form_ids":["PS-000082"],"reading":"hoi³ fa³ ʁau¹","gloss_zh":"觜火猴","reading_status":null,"input_ready":true}
+{"id":"TJ-W-076","kind":"word","text":"󰁒","form_ids":["PS-000083"],"reading":"sam⁵ sui³ jon²","gloss_zh":"参水猿","reading_status":null,"input_ready":true}
+{"id":"TJ-W-077","kind":"word","text":"󰁓","form_ids":["PS-000084"],"reading":"ɕen³ mok³ ŋa:n⁶","gloss_zh":"井木犴","reading_status":null,"input_ready":true}
+{"id":"TJ-W-078","kind":"word","text":"󰁔","form_ids":["PS-000085"],"reading":"ȶui³ ȶum¹ ja:ŋ²","gloss_zh":"鬼金羊","reading_status":null,"input_ready":true}
+{"id":"TJ-W-079","kind":"word","text":"󰁕","form_ids":["PS-000086"],"reading":"lu⁴ thu³ ts:aŋ¹","gloss_zh":"柳土獐","reading_status":null,"input_ready":true}
+{"id":"TJ-W-080","kind":"word","text":"󰁖","form_ids":["PS-000087"],"reading":"ɕa:ŋ¹ ȵot⁸ ma⁴","gloss_zh":"星日马","reading_status":null,"input_ready":true}
+{"id":"TJ-W-081","kind":"word","text":"󰁗","form_ids":["PS-000088"],"reading":"tsa:ŋ¹ ȵət⁸ iok⁸","gloss_zh":"张月鹿","reading_status":null,"input_ready":true}
+{"id":"TJ-W-082","kind":"word","text":"󰁘","form_ids":["PS-000089"],"reading":"jət⁷ fa³ sja²","gloss_zh":"翼火蛇","reading_status":null,"input_ready":true}
+{"id":"TJ-W-083","kind":"word","text":"󰁙","form_ids":["PS-000090"],"reading":"kəŋ⁵ sui⁵ jən⁴","gloss_zh":"轸水蚓","reading_status":null,"input_ready":true}
+{"id":"TJ-W-084","kind":"word","text":"󰁚","form_ids":["PS-000091"],"reading":"thu⁵ mok⁸ ha:i⁵","gloss_zh":"斗木蟹","reading_status":null,"input_ready":true}
+{"id":"TJ-W-085","kind":"word","text":"󰁛","form_ids":["PS-000092"],"reading":"ȵu² ȶum¹ ȵu²","gloss_zh":"牛金牛","reading_status":null,"input_ready":true}
+{"id":"TJ-W-086","kind":"word","text":"󰁜","form_ids":["PS-000093"],"reading":"nju⁴ thu³ fok⁸","gloss_zh":"女土蝠","reading_status":null,"input_ready":true}
+{"id":"TJ-W-087","kind":"word","text":"󰁝","form_ids":["PS-000094"],"reading":"su¹ ȵut⁸ su¹","gloss_zh":"虚日鼠","reading_status":null,"input_ready":true}
+{"id":"TJ-W-088","kind":"word","text":"󰁞","form_ids":["PS-000095"],"reading":"nju⁴ ȵət⁸ ʔjin⁵","gloss_zh":"危月燕","reading_status":null,"input_ready":true}
+{"id":"TJ-W-089","kind":"word","text":"󰁟","form_ids":["PS-000096"],"reading":"sək⁷ fa³ tsu¹","gloss_zh":"室火猪","reading_status":null,"input_ready":true}
+{"id":"TJ-W-090","kind":"word","text":"󰁠","form_ids":["PS-000097"],"reading":"piət⁷ sui³ hi¹","gloss_zh":"壁水貐","reading_status":null,"input_ready":true}
+{"id":"TJ-A-001","kind":"phrase","text":"󰀅󰀏󰀆󰀐󰀧","form_ids":["PS-000006","PS-000016","PS-000007","PS-000017","PS-000040"],"reading":null,"gloss_zh":"甲子乙丑海中金","reading_status":null,"input_ready":true}
+{"id":"TJ-A-002","kind":"phrase","text":"󰀇󰀑󰀈󰀒󰀥","form_ids":["PS-000008","PS-000018","PS-000009","PS-000019","PS-000038"],"reading":null,"gloss_zh":"丙寅丁卯炉中火","reading_status":null,"input_ready":true}
+{"id":"TJ-A-003","kind":"phrase","text":"󰀉󰀓󰀊󰀔󰀦","form_ids":["PS-000010","PS-000020","PS-000011","PS-000021","PS-000039"],"reading":null,"gloss_zh":"戊辰己巳大林木","reading_status":null,"input_ready":true}
+{"id":"TJ-A-004","kind":"phrase","text":"󰀋󰀕󰀌󰀖󰀨","form_ids":["PS-000012","PS-000022","PS-000013","PS-000023","PS-000041"],"reading":null,"gloss_zh":"庚午辛未路旁土","reading_status":null,"input_ready":true}
+{"id":"TJ-A-005","kind":"phrase","text":"󰀍󰀗󰀎󰀘󰀧","form_ids":["PS-000014","PS-000024","PS-000015","PS-000025","PS-000040"],"reading":null,"gloss_zh":"壬申癸酉剑锋金","reading_status":null,"input_ready":true}
+{"id":"TJ-A-006","kind":"phrase","text":"󰀅󰀙󰀆󰀚󰀥","form_ids":["PS-000006","PS-000026","PS-000007","PS-000027","PS-000038"],"reading":null,"gloss_zh":"甲戌乙亥山头火","reading_status":null,"input_ready":true}
+{"id":"TJ-A-007","kind":"phrase","text":"󰀇󰀏󰀈󰀐󰀤","form_ids":["PS-000008","PS-000016","PS-000009","PS-000017","PS-000037"],"reading":null,"gloss_zh":"丙子丁丑涧下水","reading_status":null,"input_ready":true}
+{"id":"TJ-A-008","kind":"phrase","text":"󰀉󰀑󰀊󰀒󰀨","form_ids":["PS-000010","PS-000018","PS-000011","PS-000019","PS-000041"],"reading":null,"gloss_zh":"戊寅己卯城头土","reading_status":null,"input_ready":true}
+{"id":"TJ-A-009","kind":"phrase","text":"󰀋󰀓󰀌󰀔󰀧","form_ids":["PS-000012","PS-000020","PS-000013","PS-000021","PS-000040"],"reading":null,"gloss_zh":"庚辰辛巳白腊金","reading_status":null,"input_ready":true}
+{"id":"TJ-A-010","kind":"phrase","text":"󰀍󰀕󰀎󰀖󰀦","form_ids":["PS-000014","PS-000022","PS-000015","PS-000023","PS-000039"],"reading":null,"gloss_zh":"壬午癸未杨柳木","reading_status":null,"input_ready":true}
+{"id":"TJ-A-011","kind":"phrase","text":"󰀅󰀗󰀆󰀘󰀤","form_ids":["PS-000006","PS-000024","PS-000007","PS-000025","PS-000037"],"reading":null,"gloss_zh":"甲申乙酉泉中水","reading_status":null,"input_ready":true}
+{"id":"TJ-A-012","kind":"phrase","text":"󰀇󰀙󰀈󰀚󰀨","form_ids":["PS-000008","PS-000026","PS-000009","PS-000027","PS-000041"],"reading":null,"gloss_zh":"丙戌丁亥屋上土","reading_status":null,"input_ready":true}
+{"id":"TJ-A-013","kind":"phrase","text":"󰀉󰀏󰀊󰀐󰀥","form_ids":["PS-000010","PS-000016","PS-000011","PS-000017","PS-000038"],"reading":null,"gloss_zh":"戊子己丑霹雳火","reading_status":null,"input_ready":true}
+{"id":"TJ-A-014","kind":"phrase","text":"󰀋󰀑󰀌󰀒󰀦","form_ids":["PS-000012","PS-000018","PS-000013","PS-000019","PS-000039"],"reading":null,"gloss_zh":"庚寅辛卯松柏木","reading_status":null,"input_ready":true}
+{"id":"TJ-A-015","kind":"phrase","text":"󰀍󰀓󰀎󰀔󰀤","form_ids":["PS-000014","PS-000020","PS-000015","PS-000021","PS-000037"],"reading":null,"gloss_zh":"壬辰癸巳长流水","reading_status":null,"input_ready":true}
+{"id":"TJ-A-016","kind":"phrase","text":"󰀅󰀕󰀆󰀖󰀧","form_ids":["PS-000006","PS-000022","PS-000007","PS-000023","PS-000040"],"reading":null,"gloss_zh":"甲午乙未砂石金","reading_status":null,"input_ready":true}
+{"id":"TJ-A-017","kind":"phrase","text":"󰀇󰀗󰀈󰀘󰀥","form_ids":["PS-000008","PS-000024","PS-000009","PS-000025","PS-000038"],"reading":null,"gloss_zh":"丙申丁酉山下火","reading_status":null,"input_ready":true}
+{"id":"TJ-A-018","kind":"phrase","text":"󰀉󰀙󰀊󰀚󰀦","form_ids":["PS-000010","PS-000026","PS-000011","PS-000027","PS-000039"],"reading":null,"gloss_zh":"戊戌己亥平地木","reading_status":null,"input_ready":true}
+{"id":"TJ-A-019","kind":"phrase","text":"󰀋󰀏󰀌󰀐󰀨","form_ids":["PS-000012","PS-000016","PS-000013","PS-000017","PS-000041"],"reading":null,"gloss_zh":"庚子辛丑壁上土","reading_status":null,"input_ready":true}
+{"id":"TJ-A-020","kind":"phrase","text":"󰀍󰀑󰀎󰀒󰀧","form_ids":["PS-000014","PS-000018","PS-000015","PS-000019","PS-000040"],"reading":null,"gloss_zh":"壬寅癸卯金薄金","reading_status":null,"input_ready":true}
+{"id":"TJ-A-021","kind":"phrase","text":"󰀅󰀓󰀆󰀔󰀥","form_ids":["PS-000006","PS-000020","PS-000007","PS-000021","PS-000038"],"reading":null,"gloss_zh":"甲辰乙巳覆灯火","reading_status":null,"input_ready":true}
+{"id":"TJ-A-022","kind":"phrase","text":"󰀇󰀕󰀈󰀖󰀤","form_ids":["PS-000008","PS-000022","PS-000009","PS-000023","PS-000037"],"reading":null,"gloss_zh":"丙午丁未天河水","reading_status":null,"input_ready":true}
+{"id":"TJ-A-023","kind":"phrase","text":"󰀉󰀗󰀊󰀘󰀨","form_ids":["PS-000010","PS-000024","PS-000011","PS-000025","PS-000041"],"reading":null,"gloss_zh":"戊申己酉大驿土","reading_status":null,"input_ready":true}
+{"id":"TJ-A-024","kind":"phrase","text":"󰀋󰀙󰀌󰀚󰀧","form_ids":["PS-000012","PS-000026","PS-000013","PS-000027","PS-000040"],"reading":null,"gloss_zh":"庚戌辛亥衩钏金","reading_status":null,"input_ready":true}
+{"id":"TJ-A-025","kind":"phrase","text":"󰀍󰀏󰀎󰀐󰀦","form_ids":["PS-000014","PS-000016","PS-000015","PS-000017","PS-000039"],"reading":null,"gloss_zh":"壬子癸丑桑柘木","reading_status":null,"input_ready":true}
+{"id":"TJ-A-026","kind":"phrase","text":"󰀅󰀑󰀆󰀒󰀤","form_ids":["PS-000006","PS-000018","PS-000007","PS-000019","PS-000037"],"reading":null,"gloss_zh":"甲寅乙卯大溪水","reading_status":null,"input_ready":true}
+{"id":"TJ-A-027","kind":"phrase","text":"󰀇󰀓󰀈󰀔󰀨","form_ids":["PS-000008","PS-000020","PS-000009","PS-000021","PS-000041"],"reading":null,"gloss_zh":"丙辰丁巳沙中土","reading_status":null,"input_ready":true}
+{"id":"TJ-A-028","kind":"phrase","text":"󰀉󰀕󰀊󰀖󰀥","form_ids":["PS-000010","PS-000022","PS-000011","PS-000023","PS-000038"],"reading":null,"gloss_zh":"戊午己未天上火","reading_status":null,"input_ready":true}
+{"id":"TJ-A-029","kind":"phrase","text":"󰀍󰀙󰀎󰀚󰀤","form_ids":["PS-000014","PS-000026","PS-000015","PS-000027","PS-000037"],"reading":null,"gloss_zh":"壬戌癸亥大海水","reading_status":null,"input_ready":true}
+{"id":"TJ-A-030","kind":"phrase","text":"󰀜","form_ids":["PS-000029"],"reading":null,"gloss_zh":"夏","reading_status":null,"input_ready":true}
+{"id":"TJ-A-031","kind":"phrase","text":"󰀝","form_ids":["PS-000030"],"reading":null,"gloss_zh":"秋","reading_status":null,"input_ready":true}
+{"id":"TJ-A-032","kind":"phrase","text":"󰀞","form_ids":["PS-000031"],"reading":null,"gloss_zh":"冬","reading_status":null,"input_ready":true}
+{"id":"TJ-A-033","kind":"phrase","text":"󰀛","form_ids":["PS-000028"],"reading":null,"gloss_zh":"春","reading_status":null,"input_ready":true}
+{"id":"TJ-A-034","kind":"phrase","text":"󰀜","form_ids":["PS-000029"],"reading":null,"gloss_zh":"夏","reading_status":null,"input_ready":true}
+{"id":"TJ-A-035","kind":"phrase","text":"󰀑","form_ids":["PS-000018"],"reading":null,"gloss_zh":"寅月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-036","kind":"phrase","text":"󰀁󰀾","form_ids":["PS-000002","PS-000063"],"reading":null,"gloss_zh":"五月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-037","kind":"phrase","text":"󰀒","form_ids":["PS-000019"],"reading":null,"gloss_zh":"卯月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-038","kind":"phrase","text":"󰀁󰀫","form_ids":["PS-000002","PS-000044"],"reading":null,"gloss_zh":"六月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-039","kind":"phrase","text":"󰀓","form_ids":["PS-000020"],"reading":null,"gloss_zh":"辰月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-040","kind":"phrase","text":"󰀁󰀿","form_ids":["PS-000002","PS-000064"],"reading":null,"gloss_zh":"七月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-041","kind":"phrase","text":"󰀔","form_ids":["PS-000021"],"reading":null,"gloss_zh":"巳月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-042","kind":"phrase","text":"󰀁󰁀","form_ids":["PS-000002","PS-000065"],"reading":null,"gloss_zh":"八月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-043","kind":"phrase","text":"󰀕","form_ids":["PS-000022"],"reading":null,"gloss_zh":"午月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-044","kind":"phrase","text":"󰀁󰁁","form_ids":["PS-000002","PS-000066"],"reading":null,"gloss_zh":"九月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-045","kind":"phrase","text":"󰀖","form_ids":["PS-000023"],"reading":null,"gloss_zh":"未月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-046","kind":"phrase","text":"󰀁󰁂","form_ids":["PS-000002","PS-000067"],"reading":null,"gloss_zh":"十月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-047","kind":"phrase","text":"󰀗","form_ids":["PS-000024"],"reading":null,"gloss_zh":"申月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-048","kind":"phrase","text":"󰀁󰁃","form_ids":["PS-000002","PS-000068"],"reading":null,"gloss_zh":"十一月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-049","kind":"phrase","text":"󰀘","form_ids":["PS-000025"],"reading":null,"gloss_zh":"酉月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-050","kind":"phrase","text":"󰀁󰁄","form_ids":["PS-000002","PS-000069"],"reading":null,"gloss_zh":"十二月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-051","kind":"phrase","text":"󰀙","form_ids":["PS-000026"],"reading":null,"gloss_zh":"戌月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-052","kind":"phrase","text":"󰀁󰁤","form_ids":["PS-000002","PS-000101"],"reading":null,"gloss_zh":"正月（端月）","reading_status":null,"input_ready":true}
+{"id":"TJ-A-053","kind":"phrase","text":"󰀚","form_ids":["PS-000027"],"reading":null,"gloss_zh":"亥月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-054","kind":"phrase","text":"󰀁󰀻","form_ids":["PS-000002","PS-000060"],"reading":null,"gloss_zh":"二月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-055","kind":"phrase","text":"󰀏","form_ids":["PS-000016"],"reading":null,"gloss_zh":"子月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-056","kind":"phrase","text":"󰀁󰀼","form_ids":["PS-000002","PS-000061"],"reading":null,"gloss_zh":"三月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-057","kind":"phrase","text":"󰀐","form_ids":["PS-000017"],"reading":null,"gloss_zh":"丑月","reading_status":null,"input_ready":true}
+{"id":"TJ-A-058","kind":"phrase","text":"󰀁󰀽","form_ids":["PS-000002","PS-000062"],"reading":null,"gloss_zh":"四月","reading_status":null,"input_ready":true}
+{"id":"CZ-A-083-01","kind":"phrase","text":"󰁦","form_ids":["PS-000103"],"reading":"ȶit⁷","gloss_zh":"吉","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-02","kind":"phrase","text":"󰁧","form_ids":["PS-000104"],"reading":"ɕoŋ¹","gloss_zh":"凶","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-03","kind":"phrase","text":"󰁨","form_ids":["PS-000105"],"reading":"va:ŋ⁶","gloss_zh":"旺","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-04","kind":"phrase","text":"󰁩","form_ids":["PS-000106"],"reading":"jən²","gloss_zh":"兴","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-05","kind":"phrase","text":"󰁪","form_ids":["PS-000107"],"reading":"jum¹³","gloss_zh":"阴","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-06","kind":"phrase","text":"󰁫","form_ids":["PS-000108"],"reading":"ja:ŋ²","gloss_zh":"阳","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-07","kind":"phrase","text":"󰁬","form_ids":["PS-000109"],"reading":"ȶa¹","gloss_zh":"财","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-08","kind":"phrase","text":"󰁭","form_ids":["PS-000110"],"reading":"kwan³ ʔjən⁵","gloss_zh":"官印","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-09","kind":"phrase","text":"󰁮","form_ids":["PS-000111"],"reading":"fak⁷ tak⁷","gloss_zh":"获得","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-10","kind":"phrase","text":"󰁯","form_ids":["PS-000112"],"reading":"tik⁷","gloss_zh":"满","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-11","kind":"phrase","text":"󰁰","form_ids":["PS-000113"],"reading":"ʔdu¹","gloss_zh":"寿","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-12","kind":"phrase","text":"󰁱","form_ids":["PS-000114"],"reading":"ʔda:u³","gloss_zh":"宜","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-13","kind":"phrase","text":"󰁲","form_ids":["PS-000115"],"reading":"ŋo⁴ hu³","gloss_zh":"五虎","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-14","kind":"phrase","text":"󰁳","form_ids":["PS-000116"],"reading":"tsam¹","gloss_zh":"鬼","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-15","kind":"phrase","text":"󰁴","form_ids":["PS-000117"],"reading":"ʔȵa:m¹","gloss_zh":"恶","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-16","kind":"phrase","text":"󰁵","form_ids":["PS-000118"],"reading":"va² ɣa:n²","gloss_zh":"空房","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-17","kind":"phrase","text":"󰁶","form_ids":["PS-000119"],"reading":"ku³ jiu¹","gloss_zh":"姑又","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-18","kind":"phrase","text":"󰁷","form_ids":["PS-000120"],"reading":"so³ ha:ŋ¹","gloss_zh":"梭项","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-19","kind":"phrase","text":"󰁸","form_ids":["PS-000121"],"reading":"kwam¹","gloss_zh":"引贯","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-20","kind":"phrase","text":"󰁹","form_ids":["PS-000122"],"reading":"fa:m⁴","gloss_zh":"犯","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-21","kind":"phrase","text":"󰁺","form_ids":["PS-000123"],"reading":"sa¹ boŋ²","gloss_zh":"沙朋","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-22","kind":"phrase","text":"󰁻","form_ids":["PS-000124"],"reading":"qau¹ za:i⁵","gloss_zh":"勾采","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-23","kind":"phrase","text":"󰁼","form_ids":["PS-000125"],"reading":"kwa:i⁵","gloss_zh":"怪物","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-24","kind":"phrase","text":"󰁽","form_ids":["PS-000126"],"reading":null,"gloss_zh":"绝命","reading_status":"待核","input_ready":true}
+{"id":"CZ-A-083-25","kind":"phrase","text":"󰁾","form_ids":["PS-000127"],"reading":null,"gloss_zh":"麻风","reading_status":"待核","input_ready":true}
+{"id":"CZ-A-083-26","kind":"phrase","text":"󰁿","form_ids":["PS-000128"],"reading":"tjuŋ¹ ja:ŋ¹","gloss_zh":"抬凶死者","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-27","kind":"phrase","text":"󰂀","form_ids":["PS-000129"],"reading":"ljok⁸ ndok⁷","gloss_zh":"六朵","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-28","kind":"phrase","text":"󰂁","form_ids":["PS-000130"],"reading":"ta:ŋ³¹ fə⁵²","gloss_zh":"堂扶","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-29","kind":"phrase","text":"󰂂","form_ids":["PS-000131"],"reading":"tai³¹ pja:i³¹","gloss_zh":"重丧","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-30","kind":"phrase","text":"󰂃","form_ids":["PS-000132"],"reading":"la:k⁴² ɕek³²","gloss_zh":"腊血","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-31","kind":"phrase","text":"󰂄","form_ids":["PS-000133"],"reading":"tsi⁵⁵","gloss_zh":"忌","reading_status":"已对原页","input_ready":true}
+{"id":"JP-A-212-32","kind":"phrase","text":"󰂅","form_ids":["PS-000134"],"reading":"ʔu¹","gloss_zh":"上","reading_status":"已对原页","input_ready":true}
+{"id":"JP-A-212-33","kind":"phrase","text":"󰂆","form_ids":["PS-000135"],"reading":"te³","gloss_zh":"下","reading_status":"已对原页","input_ready":true}
+{"id":"JP-A-212-34","kind":"phrase","text":"󰂇","form_ids":["PS-000136"],"reading":"si⁴","gloss_zh":"左","reading_status":"已对原页","input_ready":true}
+{"id":"JP-A-212-35","kind":"phrase","text":"󰂈","form_ids":["PS-000137"],"reading":"fa¹","gloss_zh":"右","reading_status":"已对原页","input_ready":true}
+{"id":"JP-A-212-36","kind":"phrase","text":"󰂉","form_ids":["PS-000138"],"reading":"pek⁷","gloss_zh":"百","reading_status":"已对原页","input_ready":true}
+{"id":"JP-A-212-37","kind":"phrase","text":"󰂊","form_ids":["PS-000139"],"reading":"fa:n⁶","gloss_zh":"万","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-079-38","kind":"phrase","text":"󰂣","form_ids":["PS-000164"],"reading":"mbe¹","gloss_zh":"年","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-079-39","kind":"phrase","text":"󰂤","form_ids":["PS-000165"],"reading":"njen²","gloss_zh":"月","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-079-40","kind":"phrase","text":"󰂥","form_ids":["PS-000166"],"reading":"si²","gloss_zh":"时","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-079-41","kind":"phrase","text":"󰂦","form_ids":["PS-000167"],"reading":"ji²","gloss_zh":"寅","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-079-42","kind":"phrase","text":"󰂧","form_ids":["PS-000168"],"reading":"ju⁴","gloss_zh":"酉","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-081-43","kind":"phrase","text":"󰂨","form_ids":["PS-000169"],"reading":"se¹","gloss_zh":"西","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-081-44","kind":"phrase","text":"󰂩","form_ids":["PS-000170"],"reading":"qha:m³","gloss_zh":"坎","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-A-083-45","kind":"phrase","text":"󰂪","form_ids":["PS-000171"],"reading":"ljok⁵²","gloss_zh":"六","reading_status":"已对原页","input_ready":true}
+{"id":"JT-T-180-0366-01","kind":"phrase","text":"󰀀","form_ids":["PS-000001"],"reading":"mbe¹","gloss_zh":"年","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0366-02","kind":"phrase","text":"󰀁","form_ids":["PS-000002"],"reading":"njen²","gloss_zh":"月","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0366-03","kind":"phrase","text":"󰀂","form_ids":["PS-000003"],"reading":"van¹","gloss_zh":"日","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0366-04","kind":"phrase","text":"󰀃","form_ids":["PS-000004"],"reading":"si²","gloss_zh":"时","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0366-05","kind":"phrase","text":"󰀄","form_ids":["PS-000005"],"reading":"fa:ŋ¹","gloss_zh":"方","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-01","kind":"phrase","text":"󰀅","form_ids":["PS-000006"],"reading":"ȶa:p⁷","gloss_zh":"甲","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-02","kind":"phrase","text":"󰀆","form_ids":["PS-000007"],"reading":"ʔjət⁷","gloss_zh":"乙","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-03","kind":"phrase","text":"󰀇","form_ids":["PS-000008"],"reading":"pjeŋ³","gloss_zh":"丙","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-04","kind":"phrase","text":"󰀈","form_ids":["PS-000009"],"reading":"tjeŋ¹","gloss_zh":"丁","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-05","kind":"phrase","text":"󰀉","form_ids":["PS-000010"],"reading":"mu⁶","gloss_zh":"戊","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-06","kind":"phrase","text":"󰀊","form_ids":["PS-000011"],"reading":"ȶi¹","gloss_zh":"己","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-07","kind":"phrase","text":"󰀋","form_ids":["PS-000012"],"reading":"qeŋ¹","gloss_zh":"庚","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-08","kind":"phrase","text":"󰀌","form_ids":["PS-000013"],"reading":"ɕən¹","gloss_zh":"辛","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-09","kind":"phrase","text":"󰀍","form_ids":["PS-000014"],"reading":"ȵum²","gloss_zh":"壬","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0667-10","kind":"phrase","text":"󰀎","form_ids":["PS-000015"],"reading":"ȶui⁵","gloss_zh":"癸","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-01","kind":"phrase","text":"󰀏","form_ids":["PS-000016"],"reading":null,"gloss_zh":"子","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-0910-02","kind":"phrase","text":"󰀐","form_ids":["PS-000017"],"reading":"su³","gloss_zh":"丑","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-03","kind":"phrase","text":"󰀑","form_ids":["PS-000018"],"reading":"ji²","gloss_zh":"寅","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-04","kind":"phrase","text":"󰀒","form_ids":["PS-000019"],"reading":"ma:u⁴","gloss_zh":"卯","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-05","kind":"phrase","text":"󰀓","form_ids":["PS-000020"],"reading":"sən²","gloss_zh":"辰","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-06","kind":"phrase","text":"󰀔","form_ids":["PS-000021"],"reading":null,"gloss_zh":"巳","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-0910-07","kind":"phrase","text":"󰀕","form_ids":["PS-000022"],"reading":"ŋo²","gloss_zh":"午","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-08","kind":"phrase","text":"󰀖","form_ids":["PS-000023"],"reading":"mi⁶","gloss_zh":"未","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-09","kind":"phrase","text":"󰀗","form_ids":["PS-000024"],"reading":"sən¹","gloss_zh":"申","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-10","kind":"phrase","text":"󰀘","form_ids":["PS-000025"],"reading":"ju⁴","gloss_zh":"酉","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-11","kind":"phrase","text":"󰀙","form_ids":["PS-000026"],"reading":"hət⁷","gloss_zh":"戌","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-0910-12","kind":"phrase","text":"󰀚","form_ids":["PS-000027"],"reading":"ʁa:i³","gloss_zh":"亥","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-180-1213-01","kind":"word","text":"󰀅󰀏","form_ids":["PS-000006","PS-000016"],"reading":null,"gloss_zh":"甲子","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1213-02","kind":"word","text":"󰀆󰀐","form_ids":["PS-000007","PS-000017"],"reading":null,"gloss_zh":"乙丑","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1213-03","kind":"word","text":"󰀇󰀑","form_ids":["PS-000008","PS-000018"],"reading":null,"gloss_zh":"丙寅","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1213-04","kind":"word","text":"󰀈󰀒","form_ids":["PS-000009","PS-000019"],"reading":null,"gloss_zh":"丁卯","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1213-05","kind":"word","text":"󰀉󰀓","form_ids":["PS-000010","PS-000020"],"reading":null,"gloss_zh":"戊辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1455-01","kind":"word","text":"󰀊󰀔","form_ids":["PS-000011","PS-000021"],"reading":null,"gloss_zh":"己巳","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1455-02","kind":"word","text":"󰀋󰀕","form_ids":["PS-000012","PS-000022"],"reading":null,"gloss_zh":"庚午","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1455-03","kind":"word","text":"󰀌󰀖","form_ids":["PS-000013","PS-000023"],"reading":null,"gloss_zh":"辛未","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1455-04","kind":"word","text":"󰀍󰀗","form_ids":["PS-000014","PS-000024"],"reading":null,"gloss_zh":"壬申","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1455-05","kind":"word","text":"󰀎󰀘","form_ids":["PS-000015","PS-000025"],"reading":null,"gloss_zh":"癸酉","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1700-01","kind":"word","text":"󰀅󰀙","form_ids":["PS-000006","PS-000026"],"reading":null,"gloss_zh":"甲戌","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1700-02","kind":"word","text":"󰀆󰀚","form_ids":["PS-000007","PS-000027"],"reading":null,"gloss_zh":"乙亥","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1700-03","kind":"word","text":"󰀇󰀏","form_ids":["PS-000008","PS-000016"],"reading":null,"gloss_zh":"丙子","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1700-04","kind":"word","text":"󰀈󰀐","form_ids":["PS-000009","PS-000017"],"reading":null,"gloss_zh":"丁丑","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-180-1700-05","kind":"word","text":"󰀉󰀑","form_ids":["PS-000010","PS-000018"],"reading":null,"gloss_zh":"戊寅","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0092-01","kind":"word","text":"󰀊󰀒","form_ids":["PS-000011","PS-000019"],"reading":null,"gloss_zh":"己卯","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0092-02","kind":"word","text":"󰀋󰀓","form_ids":["PS-000012","PS-000020"],"reading":null,"gloss_zh":"庚辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0092-03","kind":"word","text":"󰀌󰀔","form_ids":["PS-000013","PS-000021"],"reading":null,"gloss_zh":"辛巳","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0092-04","kind":"word","text":"󰀍󰀕","form_ids":["PS-000014","PS-000022"],"reading":null,"gloss_zh":"壬午","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0092-05","kind":"word","text":"󰀎󰀖","form_ids":["PS-000015","PS-000023"],"reading":null,"gloss_zh":"癸未","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0335-01","kind":"word","text":"󰀅󰀗","form_ids":["PS-000006","PS-000024"],"reading":null,"gloss_zh":"甲申","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0335-02","kind":"word","text":"󰀆󰀘","form_ids":["PS-000007","PS-000025"],"reading":null,"gloss_zh":"乙酉","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0335-03","kind":"word","text":"󰀇󰀙","form_ids":["PS-000008","PS-000026"],"reading":null,"gloss_zh":"丙戌","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0335-04","kind":"word","text":"󰀈󰀚","form_ids":["PS-000009","PS-000027"],"reading":null,"gloss_zh":"丁亥","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0335-05","kind":"word","text":"󰀉󰀏","form_ids":["PS-000010","PS-000016"],"reading":null,"gloss_zh":"戊子","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0577-01","kind":"word","text":"󰀊󰀐","form_ids":["PS-000011","PS-000017"],"reading":null,"gloss_zh":"己丑","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0577-02","kind":"word","text":"󰀋󰀑","form_ids":["PS-000012","PS-000018"],"reading":null,"gloss_zh":"庚寅","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0577-03","kind":"word","text":"󰀌󰀒","form_ids":["PS-000013","PS-000019"],"reading":null,"gloss_zh":"辛卯","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0577-04","kind":"word","text":"󰀍󰀓","form_ids":["PS-000014","PS-000020"],"reading":null,"gloss_zh":"壬辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0577-05","kind":"word","text":"󰀎󰀔","form_ids":["PS-000015","PS-000021"],"reading":null,"gloss_zh":"癸巳","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0822-01","kind":"word","text":"󰀅󰀕","form_ids":["PS-000006","PS-000022"],"reading":null,"gloss_zh":"甲午","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0822-02","kind":"word","text":"󰀆󰀖","form_ids":["PS-000007","PS-000023"],"reading":null,"gloss_zh":"乙未","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0822-03","kind":"word","text":"󰀇󰀗","form_ids":["PS-000008","PS-000024"],"reading":null,"gloss_zh":"丙申","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0822-04","kind":"word","text":"󰀈󰀘","form_ids":["PS-000009","PS-000025"],"reading":null,"gloss_zh":"丁酉","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-0822-05","kind":"word","text":"󰀉󰀙","form_ids":["PS-000010","PS-000026"],"reading":null,"gloss_zh":"戊戌","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1065-01","kind":"word","text":"󰀊󰀚","form_ids":["PS-000011","PS-000027"],"reading":null,"gloss_zh":"己亥","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1065-02","kind":"word","text":"󰀋󰀏","form_ids":["PS-000012","PS-000016"],"reading":null,"gloss_zh":"庚子","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1065-03","kind":"word","text":"󰀌󰀐","form_ids":["PS-000013","PS-000017"],"reading":null,"gloss_zh":"辛丑","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1065-04","kind":"word","text":"󰀍󰀑","form_ids":["PS-000014","PS-000018"],"reading":null,"gloss_zh":"壬寅","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1065-05","kind":"word","text":"󰀎󰀒","form_ids":["PS-000015","PS-000019"],"reading":null,"gloss_zh":"癸卯","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1333-01","kind":"word","text":"󰀅󰀓","form_ids":["PS-000006","PS-000020"],"reading":null,"gloss_zh":"甲辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1333-02","kind":"word","text":"󰀆󰀔","form_ids":["PS-000007","PS-000021"],"reading":null,"gloss_zh":"乙巳","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1333-03","kind":"word","text":"󰀇󰀕","form_ids":["PS-000008","PS-000022"],"reading":null,"gloss_zh":"丙午","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1333-04","kind":"word","text":"󰀈󰀖","form_ids":["PS-000009","PS-000023"],"reading":null,"gloss_zh":"丁未","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1333-05","kind":"word","text":"󰀉󰀗","form_ids":["PS-000010","PS-000024"],"reading":null,"gloss_zh":"戊申","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1577-01","kind":"word","text":"󰀊󰀘","form_ids":["PS-000011","PS-000025"],"reading":null,"gloss_zh":"己酉","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1577-02","kind":"word","text":"󰀋󰀙","form_ids":["PS-000012","PS-000026"],"reading":null,"gloss_zh":"庚戌","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1577-03","kind":"word","text":"󰀌󰀚","form_ids":["PS-000013","PS-000027"],"reading":null,"gloss_zh":"辛亥","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1577-04","kind":"word","text":"󰀍󰀏","form_ids":["PS-000014","PS-000016"],"reading":null,"gloss_zh":"壬子","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-181-1577-05","kind":"word","text":"󰀎󰀐","form_ids":["PS-000015","PS-000017"],"reading":null,"gloss_zh":"癸丑","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0188-01","kind":"word","text":"󰀅󰀑","form_ids":["PS-000006","PS-000018"],"reading":null,"gloss_zh":"甲寅","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0188-02","kind":"word","text":"󰀆󰀒","form_ids":["PS-000007","PS-000019"],"reading":null,"gloss_zh":"乙卯","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0188-03","kind":"word","text":"󰀇󰀓","form_ids":["PS-000008","PS-000020"],"reading":null,"gloss_zh":"丙辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0188-04","kind":"word","text":"󰀈󰀔","form_ids":["PS-000009","PS-000021"],"reading":null,"gloss_zh":"丁巳","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0188-05","kind":"word","text":"󰀉󰀕","form_ids":["PS-000010","PS-000022"],"reading":null,"gloss_zh":"戊午","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0431-01","kind":"word","text":"󰀊󰀖","form_ids":["PS-000011","PS-000023"],"reading":null,"gloss_zh":"己未","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0431-02","kind":"word","text":"󰀋󰀗","form_ids":["PS-000012","PS-000024"],"reading":null,"gloss_zh":"庚申","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0431-03","kind":"word","text":"󰀌󰀘","form_ids":["PS-000013","PS-000025"],"reading":null,"gloss_zh":"辛酉","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0431-04","kind":"word","text":"󰀍󰀙","form_ids":["PS-000014","PS-000026"],"reading":null,"gloss_zh":"壬戌","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0431-05","kind":"word","text":"󰀎󰀚","form_ids":["PS-000015","PS-000027"],"reading":null,"gloss_zh":"癸亥","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0732-01","kind":"phrase","text":"󰀛","form_ids":["PS-000028"],"reading":"sən¹","gloss_zh":"春","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-0732-02","kind":"phrase","text":"󰀜","form_ids":["PS-000029"],"reading":"ju⁴","gloss_zh":"夏","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-0732-03","kind":"phrase","text":"󰀝","form_ids":["PS-000030"],"reading":null,"gloss_zh":"秋","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0732-04","kind":"phrase","text":"󰀞","form_ids":["PS-000031"],"reading":"taŋ¹","gloss_zh":"冬","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-0732-05","kind":"phrase","text":"󰀟","form_ids":["PS-000032"],"reading":"taŋ¹","gloss_zh":"东","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-0732-06","kind":"phrase","text":"󰀠","form_ids":["PS-000033"],"reading":null,"gloss_zh":"南","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0732-07","kind":"phrase","text":"󰀡","form_ids":["PS-000034"],"reading":"se¹","gloss_zh":"西","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-0732-08","kind":"phrase","text":"󰀢","form_ids":["PS-000035"],"reading":null,"gloss_zh":"北","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-0732-09","kind":"phrase","text":"󰀣","form_ids":["PS-000036"],"reading":null,"gloss_zh":"中","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1032-01","kind":"phrase","text":"󰀤","form_ids":["PS-000037"],"reading":null,"gloss_zh":"水","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1032-02","kind":"phrase","text":"󰀥","form_ids":["PS-000038"],"reading":"fa³","gloss_zh":"火","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1032-03","kind":"phrase","text":"󰀦","form_ids":["PS-000039"],"reading":null,"gloss_zh":"木","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1032-04","kind":"phrase","text":"󰀧","form_ids":["PS-000040"],"reading":null,"gloss_zh":"金","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1032-05","kind":"phrase","text":"󰀨","form_ids":["PS-000041"],"reading":"ȶu³","gloss_zh":"土","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1333-01","kind":"phrase","text":"󰀩","form_ids":["PS-000042"],"reading":null,"gloss_zh":"贪","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1333-02","kind":"phrase","text":"󰀪","form_ids":["PS-000043"],"reading":null,"gloss_zh":"巨","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1333-03","kind":"phrase","text":"󰀫","form_ids":["PS-000044"],"reading":"ljok⁸","gloss_zh":"禄","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1333-04","kind":"phrase","text":"󰀬","form_ids":["PS-000045"],"reading":"fan²","gloss_zh":"文","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1333-05","kind":"phrase","text":"󰀭","form_ids":["PS-000046"],"reading":"ljem²","gloss_zh":"廉","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1333-06","kind":"phrase","text":"󰀮","form_ids":["PS-000047"],"reading":"fu⁴","gloss_zh":"武","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1333-07","kind":"phrase","text":"󰀯","form_ids":["PS-000048"],"reading":"pho⁵","gloss_zh":"破","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1333-08","kind":"phrase","text":"󰀰","form_ids":["PS-000049"],"reading":"pu²","gloss_zh":"辅","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1333-09","kind":"phrase","text":"󰀱","form_ids":["PS-000050"],"reading":null,"gloss_zh":"弼","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1633-01","kind":"phrase","text":"󰀲","form_ids":["PS-000051"],"reading":null,"gloss_zh":"乾","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1633-02","kind":"phrase","text":"󰀳","form_ids":["PS-000052"],"reading":null,"gloss_zh":"坤","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1633-03","kind":"phrase","text":"󰀴","form_ids":["PS-000053"],"reading":null,"gloss_zh":"离","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1633-04","kind":"phrase","text":"󰀵","form_ids":["PS-000054"],"reading":"mi⁶","gloss_zh":"兑","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1633-05","kind":"phrase","text":"󰀶","form_ids":["PS-000055"],"reading":"qa:i⁷","gloss_zh":"艮","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-182-1633-06","kind":"phrase","text":"󰀷","form_ids":["PS-000056"],"reading":null,"gloss_zh":"震","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1633-07","kind":"phrase","text":"󰀸","form_ids":["PS-000057"],"reading":null,"gloss_zh":"巽","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-182-1633-08","kind":"phrase","text":"󰀹","form_ids":["PS-000058"],"reading":null,"gloss_zh":"坎","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0186-01","kind":"phrase","text":"□","form_ids":[null],"reading":"ʔjət⁷","gloss_zh":"正","reading_status":"印行注音比对","input_ready":false}
+{"id":"JT-T-183-0186-02","kind":"phrase","text":"󰀻","form_ids":["PS-000060"],"reading":"ȵi⁵","gloss_zh":"二","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-183-0186-03","kind":"phrase","text":"󰀼","form_ids":["PS-000061"],"reading":"ha:m¹","gloss_zh":"三","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-183-0186-04","kind":"phrase","text":"󰀽","form_ids":["PS-000062"],"reading":null,"gloss_zh":"四","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0186-05","kind":"phrase","text":"󰀾","form_ids":["PS-000063"],"reading":"ŋo⁴","gloss_zh":"五","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-183-0186-06","kind":"phrase","text":"󰀫","form_ids":["PS-000044"],"reading":"ljok⁸","gloss_zh":"六","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-183-0427-01","kind":"phrase","text":"󰀿","form_ids":["PS-000064"],"reading":null,"gloss_zh":"七","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0427-02","kind":"phrase","text":"󰁀","form_ids":["PS-000065"],"reading":null,"gloss_zh":"八","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0427-03","kind":"phrase","text":"󰁁","form_ids":["PS-000066"],"reading":"ȶu³","gloss_zh":"九","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-183-0427-04","kind":"phrase","text":"󰁂","form_ids":["PS-000067"],"reading":null,"gloss_zh":"十","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0427-05","kind":"word","text":"󰁃","form_ids":["PS-000068"],"reading":null,"gloss_zh":"十一","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0427-06","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"十二","reading_status":"见原页音栏","input_ready":false}
+{"id":"JT-T-183-0730-01","kind":"word","text":"󰁅","form_ids":["PS-000070"],"reading":null,"gloss_zh":"角木蛟","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0730-02","kind":"word","text":"󰁆","form_ids":["PS-000071"],"reading":null,"gloss_zh":"亢金龙","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0730-03","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"氐土貉","reading_status":"见原页音栏","input_ready":false}
+{"id":"JT-T-183-0730-04","kind":"word","text":"□","form_ids":[null],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"房日兔","reading_status":"印行注音比对","input_ready":false}
+{"id":"JT-T-183-0974-01","kind":"word","text":"󰁉","form_ids":["PS-000074"],"reading":null,"gloss_zh":"心月狐","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0974-02","kind":"word","text":"󰁊","form_ids":["PS-000075"],"reading":null,"gloss_zh":"尾火虎","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0974-03","kind":"word","text":"󰁋","form_ids":["PS-000076"],"reading":null,"gloss_zh":"箕水豹","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-0974-04","kind":"word","text":"󰁌","form_ids":["PS-000077"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"奎木狼","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-183-1217-01","kind":"word","text":"󰁍","form_ids":["PS-000078"],"reading":null,"gloss_zh":"娄金狗","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-1217-02","kind":"word","text":"󰁎","form_ids":["PS-000079"],"reading":"ȵwet⁸ thu³ ti⁶","gloss_zh":"胃土雉","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-183-1217-03","kind":"word","text":"󰁏","form_ids":["PS-000080"],"reading":null,"gloss_zh":"昴日鸡","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-1217-04","kind":"word","text":"󰁐","form_ids":["PS-000081"],"reading":null,"gloss_zh":"毕月乌","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-1473-01","kind":"word","text":"󰁑","form_ids":["PS-000082"],"reading":null,"gloss_zh":"觜火猴","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-1473-02","kind":"word","text":"󰁒","form_ids":["PS-000083"],"reading":null,"gloss_zh":"参水猿","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-1473-03","kind":"word","text":"󰁓","form_ids":["PS-000084"],"reading":null,"gloss_zh":"井木犴","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-183-1473-04","kind":"word","text":"󰁔","form_ids":["PS-000085"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"鬼金羊","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-184-0190-01","kind":"word","text":"󰁙","form_ids":["PS-000090"],"reading":null,"gloss_zh":"轸水蚓","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-184-0190-02","kind":"word","text":"󰁚","form_ids":["PS-000091"],"reading":null,"gloss_zh":"斗木蟹","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-184-0190-03","kind":"word","text":"󰁛","form_ids":["PS-000092"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"牛金牛","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-184-0190-04","kind":"word","text":"󰁜","form_ids":["PS-000093"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"女土蝠","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-184-0426-01","kind":"word","text":"󰁝","form_ids":["PS-000094"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"虚日鼠","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-184-0426-02","kind":"word","text":"󰁞","form_ids":["PS-000095"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"危月燕","reading_status":"印行注音比对","input_ready":true}
+{"id":"JT-T-184-0426-03","kind":"word","text":"󰁟","form_ids":["PS-000096"],"reading":null,"gloss_zh":"室火猪","reading_status":"见原页音栏","input_ready":true}
+{"id":"JT-T-184-0426-04","kind":"word","text":"󰁠","form_ids":["PS-000097"],"reading":null,"gloss_zh":"壁水貐","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-079-0697-03","kind":"phrase","text":"󰀂","form_ids":["PS-000003"],"reading":"van¹","gloss_zh":"日","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-0697-05","kind":"phrase","text":"󰀄","form_ids":["PS-000005"],"reading":"fa:ŋ¹","gloss_zh":"方","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-01","kind":"phrase","text":"󰀅","form_ids":["PS-000006"],"reading":"ta:p⁷","gloss_zh":"甲","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-02","kind":"phrase","text":"󰀆","form_ids":["PS-000007"],"reading":"ʔjət⁷","gloss_zh":"乙","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-03","kind":"phrase","text":"󰀇","form_ids":["PS-000008"],"reading":"pjeŋ³","gloss_zh":"丙","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-04","kind":"phrase","text":"󰀈","form_ids":["PS-000009"],"reading":"tjeŋ¹","gloss_zh":"丁","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-05","kind":"phrase","text":"󰀉","form_ids":["PS-000010"],"reading":"mu⁶","gloss_zh":"戊","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-06","kind":"phrase","text":"󰀊","form_ids":["PS-000011"],"reading":"ȶi¹","gloss_zh":"己","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-07","kind":"phrase","text":"󰀋","form_ids":["PS-000012"],"reading":"qeŋ¹","gloss_zh":"庚","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-08","kind":"phrase","text":"󰀌","form_ids":["PS-000013"],"reading":"ɕən¹","gloss_zh":"辛","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-09","kind":"phrase","text":"󰀍","form_ids":["PS-000014"],"reading":"ȵum²","gloss_zh":"壬","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1062-10","kind":"phrase","text":"󰀎","form_ids":["PS-000015"],"reading":"ȶui⁵","gloss_zh":"癸","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-01","kind":"phrase","text":"󰀏","form_ids":["PS-000016"],"reading":"ɕi³","gloss_zh":"子","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-02","kind":"phrase","text":"󰀐","form_ids":["PS-000017"],"reading":"su³","gloss_zh":"丑","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-04","kind":"phrase","text":"󰀒","form_ids":["PS-000019"],"reading":"ma:u⁴","gloss_zh":"卯","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-05","kind":"phrase","text":"󰀓","form_ids":["PS-000020"],"reading":"sən²","gloss_zh":"辰","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-06","kind":"phrase","text":"󰀔","form_ids":["PS-000021"],"reading":"ɕi⁴","gloss_zh":"巳","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-07","kind":"phrase","text":"󰀕","form_ids":["PS-000022"],"reading":"ŋo²","gloss_zh":"午","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-08","kind":"phrase","text":"󰀖","form_ids":["PS-000023"],"reading":"mi⁶","gloss_zh":"未","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-09","kind":"phrase","text":"󰀗","form_ids":["PS-000024"],"reading":"sən¹","gloss_zh":"申","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-11","kind":"phrase","text":"󰀙","form_ids":["PS-000026"],"reading":"hət⁷","gloss_zh":"戌","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1369-12","kind":"phrase","text":"󰀚","form_ids":["PS-000027"],"reading":"ʁa:i³","gloss_zh":"亥","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-079-1740-01","kind":"word","text":"󰀅󰀏","form_ids":["PS-000006","PS-000016"],"reading":null,"gloss_zh":"甲子","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-079-1740-02","kind":"word","text":"󰀆󰀐","form_ids":["PS-000007","PS-000017"],"reading":null,"gloss_zh":"乙丑","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-079-1740-03","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"丙寅","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-079-1740-04","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"丁卯","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-079-1740-05","kind":"word","text":"󰀉󰀓","form_ids":["PS-000010","PS-000020"],"reading":null,"gloss_zh":"戊辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-079-1740-06","kind":"word","text":"󰀊󰀔","form_ids":["PS-000011","PS-000021"],"reading":null,"gloss_zh":"己巳","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-079-1740-07","kind":"word","text":"󰀋󰀕","form_ids":["PS-000012","PS-000022"],"reading":null,"gloss_zh":"庚午","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0116-01","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"辛未","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0116-02","kind":"word","text":"󰀍󰀗","form_ids":["PS-000014","PS-000024"],"reading":null,"gloss_zh":"壬申","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0116-03","kind":"word","text":"□󰂧","form_ids":[null,"PS-000168"],"reading":null,"gloss_zh":"癸酉","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0116-04","kind":"word","text":"󰀅□","form_ids":["PS-000006",null],"reading":null,"gloss_zh":"甲戌","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0116-05","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"乙亥","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0116-06","kind":"word","text":"󰀇󰀏","form_ids":["PS-000008","PS-000016"],"reading":null,"gloss_zh":"丙子","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0116-07","kind":"word","text":"󰀈□","form_ids":["PS-000009",null],"reading":null,"gloss_zh":"丁丑","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0396-01","kind":"word","text":"󰀉󰂦","form_ids":["PS-000010","PS-000167"],"reading":null,"gloss_zh":"戊寅","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0396-02","kind":"word","text":"󰀊󰀒","form_ids":["PS-000011","PS-000019"],"reading":null,"gloss_zh":"己卯","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0396-03","kind":"word","text":"󰀋󰀓","form_ids":["PS-000012","PS-000020"],"reading":null,"gloss_zh":"庚辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0396-04","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"辛巳","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0396-05","kind":"word","text":"󰀍󰀕","form_ids":["PS-000014","PS-000022"],"reading":null,"gloss_zh":"壬午","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0396-06","kind":"word","text":"","form_ids":[],"reading":null,"gloss_zh":"癸未","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0396-07","kind":"word","text":"","form_ids":[],"reading":null,"gloss_zh":"甲申","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0675-01","kind":"word","text":"󰀆󰂧","form_ids":["PS-000007","PS-000168"],"reading":null,"gloss_zh":"乙酉","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0675-02","kind":"word","text":"󰀇󰀙","form_ids":["PS-000008","PS-000026"],"reading":null,"gloss_zh":"丙戌","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0675-03","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"丁亥","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0675-04","kind":"word","text":"󰀉󰀏","form_ids":["PS-000010","PS-000016"],"reading":null,"gloss_zh":"戊子","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0675-05","kind":"word","text":"󰀊󰀐","form_ids":["PS-000011","PS-000017"],"reading":null,"gloss_zh":"己丑","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0675-06","kind":"word","text":"󰀋󰂦","form_ids":["PS-000012","PS-000167"],"reading":null,"gloss_zh":"庚寅","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0675-07","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"辛卯","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0958-01","kind":"word","text":"󰀍󰀓","form_ids":["PS-000014","PS-000020"],"reading":null,"gloss_zh":"壬辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0958-02","kind":"word","text":"","form_ids":[],"reading":null,"gloss_zh":"癸巳","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0958-03","kind":"word","text":"󰀅󰀕","form_ids":["PS-000006","PS-000022"],"reading":null,"gloss_zh":"甲午","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0958-04","kind":"word","text":"󰀆󰀖","form_ids":["PS-000007","PS-000023"],"reading":null,"gloss_zh":"乙未","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0958-05","kind":"word","text":"󰀇󰀗","form_ids":["PS-000008","PS-000024"],"reading":null,"gloss_zh":"丙申","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-0958-06","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"丁酉","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-0958-07","kind":"word","text":"󰀉□","form_ids":["PS-000010",null],"reading":null,"gloss_zh":"戊戌","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1244-01","kind":"word","text":"","form_ids":[],"reading":null,"gloss_zh":"己亥","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1244-02","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"庚子","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1244-03","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"辛丑","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1244-04","kind":"word","text":"","form_ids":[],"reading":null,"gloss_zh":"壬寅","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1244-05","kind":"word","text":"󰀎󰀒","form_ids":["PS-000015","PS-000019"],"reading":null,"gloss_zh":"癸卯","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1244-06","kind":"word","text":"󰀅󰀓","form_ids":["PS-000006","PS-000020"],"reading":null,"gloss_zh":"甲辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1244-07","kind":"word","text":"󰀆󰀔","form_ids":["PS-000007","PS-000021"],"reading":null,"gloss_zh":"乙巳","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1526-01","kind":"word","text":"󰀇󰀕","form_ids":["PS-000008","PS-000022"],"reading":null,"gloss_zh":"丙午","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1526-02","kind":"word","text":"󰀈󰀖","form_ids":["PS-000009","PS-000023"],"reading":null,"gloss_zh":"丁未","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1526-03","kind":"word","text":"󰀉󰀗","form_ids":["PS-000010","PS-000024"],"reading":null,"gloss_zh":"戊申","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1526-04","kind":"word","text":"󰀊󰂧","form_ids":["PS-000011","PS-000168"],"reading":null,"gloss_zh":"己酉","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1526-05","kind":"word","text":"󰀋󰀙","form_ids":["PS-000012","PS-000026"],"reading":null,"gloss_zh":"庚戌","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1526-06","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"辛亥","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1526-07","kind":"word","text":"󰀍󰀏","form_ids":["PS-000014","PS-000016"],"reading":null,"gloss_zh":"壬子","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1805-01","kind":"word","text":"□󰀐","form_ids":[null,"PS-000017"],"reading":null,"gloss_zh":"癸丑","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1805-02","kind":"word","text":"󰀅󰂦","form_ids":["PS-000006","PS-000167"],"reading":null,"gloss_zh":"甲寅","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1805-03","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"乙卯","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1805-04","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"丙辰","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1805-05","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"丁巳","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-080-1805-06","kind":"word","text":"󰀉󰀕","form_ids":["PS-000010","PS-000022"],"reading":null,"gloss_zh":"戊午","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-080-1805-07","kind":"word","text":"󰀊󰀖","form_ids":["PS-000011","PS-000023"],"reading":null,"gloss_zh":"己未","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-081-0107-01","kind":"word","text":"󰀋󰀗","form_ids":["PS-000012","PS-000024"],"reading":null,"gloss_zh":"庚申","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-081-0107-02","kind":"word","text":"□□","form_ids":[null,null],"reading":null,"gloss_zh":"辛酉","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-081-0107-03","kind":"word","text":"󰀍󰀙","form_ids":["PS-000014","PS-000026"],"reading":null,"gloss_zh":"壬戌","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-081-0107-04","kind":"word","text":"","form_ids":[],"reading":null,"gloss_zh":"癸亥","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-081-0435-01","kind":"phrase","text":"󰀛","form_ids":["PS-000028"],"reading":"sən¹","gloss_zh":"春","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0435-02","kind":"phrase","text":"󰀜","form_ids":["PS-000029"],"reading":"ja³","gloss_zh":"夏","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0435-03","kind":"phrase","text":"󰀝","form_ids":["PS-000030"],"reading":"ɕu¹","gloss_zh":"秋","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0435-04","kind":"phrase","text":"󰀞","form_ids":["PS-000031"],"reading":"toŋ¹","gloss_zh":"冬","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0435-05","kind":"phrase","text":"󰀟","form_ids":["PS-000032"],"reading":"toŋ¹","gloss_zh":"东","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0435-06","kind":"phrase","text":"󰀠","form_ids":["PS-000033"],"reading":"na:m²","gloss_zh":"南","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0435-08","kind":"phrase","text":"󰀢","form_ids":["PS-000035"],"reading":"ba:k⁸","gloss_zh":"北","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0435-09","kind":"phrase","text":"󰀣","form_ids":["PS-000036"],"reading":"ta⁵","gloss_zh":"中","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0772-01","kind":"phrase","text":"󰀤","form_ids":["PS-000037"],"reading":"sui³","gloss_zh":"水","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0772-02","kind":"phrase","text":"󰀥","form_ids":["PS-000038"],"reading":"fa³","gloss_zh":"火","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0772-03","kind":"phrase","text":"󰀦","form_ids":["PS-000039"],"reading":"mok⁸","gloss_zh":"木","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0772-04","kind":"phrase","text":"󰀧","form_ids":["PS-000040"],"reading":"ȶum¹","gloss_zh":"金","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-0772-05","kind":"phrase","text":"󰀨","form_ids":["PS-000041"],"reading":"tu³","gloss_zh":"土","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1108-01","kind":"phrase","text":"󰀩","form_ids":["PS-000042"],"reading":"tha:m¹","gloss_zh":"贪","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1108-02","kind":"phrase","text":"󰀪","form_ids":["PS-000043"],"reading":"tu²","gloss_zh":"巨","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1108-03","kind":"phrase","text":"󰀫","form_ids":["PS-000044"],"reading":"ljok⁸","gloss_zh":"禄","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1108-04","kind":"phrase","text":"󰀬","form_ids":["PS-000045"],"reading":"fan²","gloss_zh":"文","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1108-05","kind":"phrase","text":"󰀭","form_ids":["PS-000046"],"reading":"ljem²","gloss_zh":"廉","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1108-06","kind":"phrase","text":"󰀮","form_ids":["PS-000047"],"reading":"fu⁴","gloss_zh":"武","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1108-07","kind":"phrase","text":"󰀯","form_ids":["PS-000048"],"reading":"pho⁵","gloss_zh":"破","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1108-08","kind":"phrase","text":"󰀰","form_ids":["PS-000049"],"reading":"pu²","gloss_zh":"辅","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1108-09","kind":"phrase","text":"󰀱","form_ids":["PS-000050"],"reading":"pjit⁸","gloss_zh":"弼","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1445-01","kind":"phrase","text":"󰀲","form_ids":["PS-000051"],"reading":"ten²","gloss_zh":"乾","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1445-02","kind":"phrase","text":"󰀳","form_ids":["PS-000052"],"reading":"fən¹","gloss_zh":"坤","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1445-03","kind":"phrase","text":"󰀴","form_ids":["PS-000053"],"reading":"li²","gloss_zh":"离","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1445-04","kind":"phrase","text":"󰀵","form_ids":["PS-000054"],"reading":"tei⁶","gloss_zh":"兑","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1445-05","kind":"phrase","text":"󰀶","form_ids":["PS-000055"],"reading":"qan⁵","gloss_zh":"艮","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1445-06","kind":"phrase","text":"󰀷","form_ids":["PS-000056"],"reading":"tsan⁵","gloss_zh":"震","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1445-07","kind":"phrase","text":"󰀸","form_ids":["PS-000057"],"reading":"hən⁵","gloss_zh":"巽","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-081-1787-01","kind":"word","text":"󰁅","form_ids":["PS-000070"],"reading":null,"gloss_zh":"角木蛟","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-081-1787-02","kind":"word","text":"󰁆","form_ids":["PS-000071"],"reading":null,"gloss_zh":"亢金龙","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-081-1787-03","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"氐土貉","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-081-1787-04","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"房日兔","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-082-0106-01","kind":"word","text":"󰁉","form_ids":["PS-000074"],"reading":null,"gloss_zh":"心月狐","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0106-02","kind":"word","text":"󰁊","form_ids":["PS-000075"],"reading":null,"gloss_zh":"尾火虎","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0106-03","kind":"word","text":"󰁋","form_ids":["PS-000076"],"reading":null,"gloss_zh":"箕水豹","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0106-04","kind":"word","text":"󰁌","form_ids":["PS-000077"],"reading":null,"gloss_zh":"奎木狼","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0394-01","kind":"word","text":"󰁍","form_ids":["PS-000078"],"reading":null,"gloss_zh":"娄金狗","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0394-02","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"胃土雉","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-082-0394-03","kind":"word","text":"󰁏","form_ids":["PS-000080"],"reading":null,"gloss_zh":"昴日鸡","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0394-04","kind":"word","text":"󰁐","form_ids":["PS-000081"],"reading":null,"gloss_zh":"毕月乌","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0698-01","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"觜火猴","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-082-0698-02","kind":"word","text":"󰁒","form_ids":["PS-000083"],"reading":null,"gloss_zh":"参水猿","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0698-03","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"井木犴","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-082-0698-04","kind":"word","text":"󰁔","form_ids":["PS-000085"],"reading":null,"gloss_zh":"鬼金羊","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0987-01","kind":"word","text":"󰁕","form_ids":["PS-000086"],"reading":null,"gloss_zh":"柳土獐","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0987-02","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"星日马","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-082-0987-03","kind":"word","text":"󰁗","form_ids":["PS-000088"],"reading":null,"gloss_zh":"张月鹿","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-0987-04","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"翼火蛇","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-082-1277-01","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"轸水蚓","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-082-1277-02","kind":"word","text":"󰁚","form_ids":["PS-000091"],"reading":null,"gloss_zh":"斗木蟹","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-1277-03","kind":"word","text":"󰁛","form_ids":["PS-000092"],"reading":null,"gloss_zh":"牛金牛","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-1277-04","kind":"word","text":"󰁜","form_ids":["PS-000093"],"reading":null,"gloss_zh":"女土蝠","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-1565-01","kind":"word","text":"󰁝","form_ids":["PS-000094"],"reading":null,"gloss_zh":"虚日鼠","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-1565-02","kind":"word","text":"󰁞","form_ids":["PS-000095"],"reading":null,"gloss_zh":"危月燕","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-1565-03","kind":"word","text":"󰁟","form_ids":["PS-000096"],"reading":null,"gloss_zh":"室火猪","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-082-1565-04","kind":"word","text":"󰁠","form_ids":["PS-000097"],"reading":null,"gloss_zh":"壁水貐","reading_status":"见原页音栏","input_ready":true}
+{"id":"CZ-T-083-0177-01","kind":"phrase","text":"󰁤","form_ids":["PS-000101"],"reading":"tsjeŋ¹³","gloss_zh":"正","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0177-02","kind":"phrase","text":"󰀻","form_ids":["PS-000060"],"reading":"ȵi","gloss_zh":"二","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0177-03","kind":"phrase","text":"󰀼","form_ids":["PS-000061"],"reading":"ha:m¹","gloss_zh":"三","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0177-04","kind":"phrase","text":"󰀽","form_ids":["PS-000062"],"reading":"ɕi³⁵","gloss_zh":"四","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0177-05","kind":"phrase","text":"󰀾","form_ids":["PS-000063"],"reading":"ŋo⁵²","gloss_zh":"五","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0453-01","kind":"phrase","text":"󰀿","form_ids":["PS-000064"],"reading":"ɕət⁵⁵","gloss_zh":"七","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0453-02","kind":"phrase","text":"󰁀","form_ids":["PS-000065"],"reading":"pa:t³⁵","gloss_zh":"八","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0453-03","kind":"phrase","text":"󰁁","form_ids":["PS-000066"],"reading":"ȶu³³","gloss_zh":"九","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0453-04","kind":"phrase","text":"󰁂","form_ids":["PS-000067"],"reading":"sup³²","gloss_zh":"十","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0453-05","kind":"word","text":"󰁃","form_ids":["PS-000068"],"reading":"sup³² ʔjət⁵⁵","gloss_zh":"十一","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-T-083-0453-06","kind":"word","text":"󰁄","form_ids":["PS-000069"],"reading":"sup³² ȵi","gloss_zh":"十二","reading_status":"已对原页","input_ready":true}
+{"id":"CZ-W-014-0514","kind":"word","text":"","form_ids":[],"reading":"pa:t⁷ tu⁴ ȶu³ la²","gloss_zh":"八斗九腊","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-014-1638","kind":"word","text":"","form_ids":[],"reading":"pa:t⁷ tha:m¹","gloss_zh":"把贪","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-015-0155","kind":"word","text":"","form_ids":[],"reading":"pu² thu³","gloss_zh":"不土","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-015-0507","kind":"word","text":"","form_ids":[],"reading":"pu² pa:t⁸","gloss_zh":"不八","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-015-1142","kind":"word","text":"","form_ids":[],"reading":"pu² tən³","gloss_zh":"不灯","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-015-1565","kind":"word","text":"","form_ids":[],"reading":"pu² qam¹","gloss_zh":"不苦","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-016-0169","kind":"word","text":"","form_ids":[],"reading":"pu² ta:u⁵","gloss_zh":"不倒","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-016-0590","kind":"word","text":"","form_ids":[],"reading":"pa:n⁵ joŋ⁶","gloss_zh":"板拥","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-016-1082","kind":"word","text":"","form_ids":[],"reading":"pja:ŋ⁵ knŋ¹","gloss_zh":"板共","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-016-1501","kind":"word","text":"","form_ids":[],"reading":"pa:t⁷ pjən²","gloss_zh":"八平","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-017-0167","kind":"word","text":"","form_ids":[],"reading":"pe² liok⁸","gloss_zh":"白略","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-017-0582","kind":"word","text":"","form_ids":[],"reading":"pə² mu²","gloss_zh":"白木","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-017-0997","kind":"word","text":"","form_ids":[],"reading":"pja:i²","gloss_zh":"别","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-017-1482","kind":"word","text":"","form_ids":[],"reading":"pja:i² kuŋ¹","gloss_zh":"别共","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-018-0169","kind":"word","text":"","form_ids":[],"reading":"pja² khu¹","gloss_zh":"别库","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-018-0585","kind":"word","text":"","form_ids":[],"reading":"pa:i¹ ha:ŋ¹","gloss_zh":"拜项","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-018-0789","kind":"word","text":"","form_ids":[],"reading":"pi² khu¹","gloss_zh":"必库","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-018-1203","kind":"word","text":"","form_ids":[],"reading":"pa:ŋ² ta:ŋ²","gloss_zh":"旁堂","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-019-0520","kind":"word","text":"","form_ids":[],"reading":"tu³ jum¹","gloss_zh":"都用","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-019-1009","kind":"word","text":"","form_ids":[],"reading":"te³ qan⁵","gloss_zh":"呆肯","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-019-1639","kind":"word","text":"","form_ids":[],"reading":"te³ ȵen¹","gloss_zh":"呆念","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-020-0250","kind":"word","text":"","form_ids":[],"reading":"te³ ʔdjan¹","gloss_zh":"呆电","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-020-0665","kind":"word","text":"","form_ids":[],"reading":"te³ qa¹","gloss_zh":"呆嘎","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-020-1010","kind":"word","text":"","form_ids":[],"reading":"ta:i³ sa¹","gloss_zh":"呆啥","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-020-1495","kind":"word","text":"","form_ids":[],"reading":"ta¹ va:ŋ⁶","gloss_zh":"大旺","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-021-0176","kind":"word","text":"","form_ids":[],"reading":"te³ fa:m⁴","gloss_zh":"大皇","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-021-0591","kind":"word","text":"","form_ids":[],"reading":"ta:i⁶ va⁶","gloss_zh":"代挖","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-021-1076","kind":"word","text":"","form_ids":[],"reading":"ta:i⁶ va⁶ ha:k⁸","gloss_zh":"代挖蛤","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-021-1560","kind":"word","text":"","form_ids":[],"reading":"ta:i⁵ pa:i⁵","gloss_zh":"代败","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-022-0164","kind":"word","text":"","form_ids":[],"reading":"ta:i⁶ paŋ¹","gloss_zh":"代棒","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-022-0798","kind":"word","text":"","form_ids":[],"reading":"tai¹ pja:i²","gloss_zh":"代排","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-022-1218","kind":"word","text":"","form_ids":[],"reading":"ti³ phi³","gloss_zh":"低批","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-022-1568","kind":"word","text":"","form_ids":[],"reading":"ti⁶ mət⁸","gloss_zh":"地闷","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-023-0231","kind":"word","text":"","form_ids":[],"reading":"toi⁵ tau²","gloss_zh":"对逃","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-023-0723","kind":"word","text":"","form_ids":[],"reading":"tu³ ȶui³","gloss_zh":"都居","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-023-1073","kind":"word","text":"","form_ids":[],"reading":"tu³ ha³","gloss_zh":"都哈","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-023-1493","kind":"word","text":"","form_ids":[],"reading":"ta:ŋ² fa⁴","gloss_zh":"当华","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-024-0250","kind":"word","text":"","form_ids":[],"reading":"ta² va:m²","gloss_zh":"当皇","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-024-0666","kind":"word","text":"","form_ids":[],"reading":"ta:ŋ² ȵan⁵","gloss_zh":"当宁","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-024-1081","kind":"word","text":"","form_ids":[],"reading":"ti⁶ tson⁵","gloss_zh":"的转","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-024-1566","kind":"word","text":"","form_ids":[],"reading":"tu⁴ vjən³","gloss_zh":"斗飞","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-025-0176","kind":"word","text":"","form_ids":[],"reading":"tu⁵ taŋ³","gloss_zh":"斗当","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-025-0811","kind":"word","text":"","form_ids":[],"reading":"tjau³ tjət⁷","gloss_zh":"地点","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-025-1303","kind":"word","text":"","form_ids":[],"reading":"ti⁶ ljək⁸","gloss_zh":"低列","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-025-1727","kind":"word","text":"","form_ids":[],"reading":"tu⁴","gloss_zh":"赌","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-026-0162","kind":"word","text":"","form_ids":[],"reading":"ta:u⁵ pa⁵","gloss_zh":"刀把","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-026-0513","kind":"word","text":"","form_ids":[],"reading":"ta:u⁶ la:n²","gloss_zh":"倒栏","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-026-0934","kind":"word","text":"","form_ids":[],"reading":"tje² ndju¹","gloss_zh":"迭茹","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-026-1640","kind":"word","text":"","form_ids":[],"reading":"fa³ sjeu³","gloss_zh":"发休","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-027-0156","kind":"word","text":"","form_ids":[],"reading":"fa³ la:i²","gloss_zh":"发腊","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-027-0579","kind":"word","text":"","form_ids":[],"reading":"fa³ tsi⁵","gloss_zh":"发挤","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-027-1073","kind":"word","text":"","form_ids":[],"reading":"fu⁵ ȶui⁵","gloss_zh":"富举","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-027-1496","kind":"word","text":"","form_ids":[],"reading":"foŋ² jən²","gloss_zh":"逢寅","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-027-1849","kind":"word","text":"","form_ids":[],"reading":"foŋ² joŋ²","gloss_zh":"封容","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-028-0442","kind":"word","text":"","form_ids":[],"reading":"foŋ¹ tjen¹","gloss_zh":"封店","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-028-0931","kind":"word","text":"","form_ids":[],"reading":"foŋ² ȶən¹","gloss_zh":"封紧","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-028-1706","kind":"word","text":"","form_ids":[],"reading":"kwa:n³ ʔjən⁵","gloss_zh":"关引","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-029-0301","kind":"word","text":"","form_ids":[],"reading":"qoŋ¹ joŋ²","gloss_zh":"公溶","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-029-0721","kind":"word","text":"","form_ids":[],"reading":"qup⁷ ʔbən¹","gloss_zh":"公闷","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-029-1143","kind":"word","text":"","form_ids":[],"reading":"ka¹ ʔbən⁵","gloss_zh":"嘎门","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-029-1564","kind":"word","text":"","form_ids":[],"reading":"qo² mok⁸","gloss_zh":"各木","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-030-0233","kind":"word","text":"","form_ids":[],"reading":"ʔa:u³ na:u⁴","gloss_zh":"高挠","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-030-0654","kind":"word","text":"","form_ids":[],"reading":"qau¹ za:i⁵","gloss_zh":"告采","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-030-1145","kind":"word","text":"","form_ids":[],"reading":"ku³ jiu¹","gloss_zh":"姑右","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-030-1567","kind":"word","text":"","form_ids":[],"reading":"ku³ ɕu¹","gloss_zh":"姑秀","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-031-0306","kind":"word","text":"","form_ids":[],"reading":"ku³ tok³","gloss_zh":"姑夺","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-031-0792","kind":"word","text":"","form_ids":[],"reading":"ku³ tjau³","gloss_zh":"姑刀","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-031-1208","kind":"word","text":"","form_ids":[],"reading":"ku³ so¹","gloss_zh":"姑错","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-031-1553","kind":"word","text":"","form_ids":[],"reading":"ku³ mot³","gloss_zh":"姑木","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-032-0163","kind":"word","text":"","form_ids":[],"reading":"qai⁴ lau⁶","gloss_zh":"该老","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-032-0657","kind":"word","text":"","form_ids":[],"reading":"ka:n⁶ tsam¹","gloss_zh":"干站","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-032-0939","kind":"word","text":"","form_ids":[],"reading":"qoŋ⁵ qa:u⁵","gloss_zh":"公告","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-032-1218","kind":"word","text":"","form_ids":[],"reading":"qoŋ⁵ tju⁵ pən³","gloss_zh":"公斗奔","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-032-1498","kind":"word","text":"","form_ids":[],"reading":"qoŋ⁵ tsje¹ jeu²","gloss_zh":"公借育","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-032-1779","kind":"word","text":"","form_ids":[],"reading":"qup⁷ ʔbən¹","gloss_zh":"狗笨","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-033-0300","kind":"word","text":"","form_ids":[],"reading":"ko⁶ ȶa:u⁶","gloss_zh":"狗繳","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-033-0646","kind":"word","text":"","form_ids":[],"reading":"qai⁴ ŋui²","gloss_zh":"改恶","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-033-1061","kind":"word","text":"","form_ids":[],"reading":"qai⁴ lui⁵","gloss_zh":"改磊","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-033-1545","kind":"word","text":"","form_ids":[],"reading":"qan³ thon³","gloss_zh":"勾圈","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-034-0150","kind":"word","text":"","form_ids":[],"reading":"qau³ ȶa²","gloss_zh":"勾甲","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-034-0927","kind":"word","text":"","form_ids":[],"reading":"ham³ ʔde³","gloss_zh":"哈梯","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-034-1348","kind":"word","text":"","form_ids":[],"reading":"ha:k⁸ ti⁶","gloss_zh":"哈地","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-034-1840","kind":"word","text":"","form_ids":[],"reading":"ha:m¹ ho³","gloss_zh":"汗和","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-035-0676","kind":"word","text":"","form_ids":[],"reading":"ha:m¹ fa⁴","gloss_zh":"汗华","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-035-0883","kind":"word","text":"","form_ids":[],"reading":"ha:m¹ sjek⁷","gloss_zh":"汗显","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-035-1304","kind":"word","text":"","form_ids":[],"reading":"ha¹ ma:ŋ²","gloss_zh":"汗忙","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-035-1725","kind":"word","text":"","form_ids":[],"reading":"fon³","gloss_zh":"欢","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-036-0155","kind":"word","text":"","form_ids":[],"reading":"hu³ thu³","gloss_zh":"乎土","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-036-0501","kind":"word","text":"","form_ids":[],"reading":"hu³ ȵu²","gloss_zh":"乎牛","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-036-0847","kind":"word","text":"","form_ids":[],"reading":"fu³ la:ŋ⁵","gloss_zh":"乎浪","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-036-1260","kind":"word","text":"","form_ids":[],"reading":"ho³ hot⁷","gloss_zh":"曷活","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-037-0546","kind":"word","text":"","form_ids":[],"reading":"ȶoŋ¹ sa:n¹","gloss_zh":"觉散","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-037-0777","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ ȶoŋ¹ la:u⁴","gloss_zh":"六觉劳","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-037-1907","kind":"word","text":"","form_ids":[],"reading":"pa:t⁷ ȶoŋ¹ ti³","gloss_zh":"八觉低","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-038-1101","kind":"word","text":"","form_ids":[],"reading":"ȶət⁷ li¹","gloss_zh":"吉利","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-038-1514","kind":"word","text":"","form_ids":[],"reading":"ȶət⁷ ljən²","gloss_zh":"吉林","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-039-0240","kind":"word","text":"","form_ids":[],"reading":"ȶum¹ ta:ŋ²","gloss_zh":"金堂","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-039-0375","kind":"word","text":"","form_ids":[],"reading":"mok⁸ ta:ŋ²","gloss_zh":"木堂","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-039-1068","kind":"word","text":"","form_ids":[],"reading":"ȶu³ mon⁶","gloss_zh":"九满","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-039-1482","kind":"word","text":"","form_ids":[],"reading":"ȶu³ qa:u³","gloss_zh":"九高","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-040-0166","kind":"word","text":"","form_ids":[],"reading":"ȶu³ phən¹","gloss_zh":"九喷","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-040-0589","kind":"word","text":"","form_ids":[],"reading":"ȶu³ ȶi¹","gloss_zh":"九忌","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-040-1012","kind":"word","text":"","form_ids":[],"reading":"ȶu³ ho³","gloss_zh":"九火","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-040-1578","kind":"word","text":"","form_ids":[],"reading":"ȶu³ ho³ mon⁶","gloss_zh":"九火满","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-041-0159","kind":"word","text":"","form_ids":[],"reading":"ȶu³ fen³","gloss_zh":"九翻","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-041-0582","kind":"word","text":"","form_ids":[],"reading":"ȶen² toi⁶","gloss_zh":"经兑","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-041-0936","kind":"word","text":"","form_ids":[],"reading":"tsjem³ ɕən¹","gloss_zh":"尖辛","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-041-1432","kind":"word","text":"","form_ids":[],"reading":"ȶi¹ ŋa⁶","gloss_zh":"记案","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-041-1857","kind":"word","text":"","form_ids":[],"reading":"tsje¹ tum⁶","gloss_zh":"借冬","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-042-0520","kind":"word","text":"","form_ids":[],"reading":"ȶui⁵ ȵan²","gloss_zh":"举银","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-042-0943","kind":"word","text":"","form_ids":[],"reading":"ȶum¹ tjeŋ¹","gloss_zh":"金店","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-042-1364","kind":"word","text":"","form_ids":[],"reading":"ȶum¹ ta:u⁵","gloss_zh":"金倒","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-042-1786","kind":"word","text":"","form_ids":[],"reading":"ȶum² qok⁵","gloss_zh":"金可","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-043-0307","kind":"word","text":"","form_ids":[],"reading":"ȶum¹ lin⁵","gloss_zh":"金领","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-043-1152","kind":"word","text":"","form_ids":[],"reading":"khuŋ¹ moŋ²","gloss_zh":"空蒙","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-043-1644","kind":"word","text":"","form_ids":[],"reading":"khum¹ va:ŋ²","gloss_zh":"空黄","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-044-0231","kind":"word","text":"","form_ids":[],"reading":"kwən¹ va²","gloss_zh":"困袜","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-044-1221","kind":"word","text":"","form_ids":[],"reading":"ljoŋ² tin²","gloss_zh":"龙庭","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-044-1856","kind":"word","text":"","form_ids":[],"reading":"ljoŋ² pha:i³","gloss_zh":"龙批","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-045-0377","kind":"word","text":"","form_ids":[],"reading":"ljoŋ² fen³","gloss_zh":"龙翻","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-045-0800","kind":"word","text":"","form_ids":[],"reading":"ljoŋ² ȶhon³","gloss_zh":"龙圈","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-045-1151","kind":"word","text":"","form_ids":[],"reading":"ljoŋ² ȶa:u³","gloss_zh":"龙交","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-045-1503","kind":"word","text":"","form_ids":[],"reading":"ljoŋ² kwa²","gloss_zh":"龙刮","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-046-0230","kind":"word","text":"","form_ids":[],"reading":"lum⁵ kwən⁵","gloss_zh":"垄滚","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-046-0653","kind":"word","text":"","form_ids":[],"reading":"loŋ⁵ ljim⁴","gloss_zh":"垄零","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-046-1075","kind":"word","text":"","form_ids":[],"reading":"lum⁵ tun⁶","gloss_zh":"笼端","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-046-1570","kind":"word","text":"","form_ids":[],"reading":"ljam⁵ pja²","gloss_zh":"冷别","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-047-0163","kind":"word","text":"","form_ids":[],"reading":"la² pa²","gloss_zh":"腊巴","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-047-0650","kind":"word","text":"","form_ids":[],"reading":"la² ma:ŋ⁴","gloss_zh":"腊忙","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-047-1138","kind":"word","text":"","form_ids":[],"reading":"la² ɕek⁸","gloss_zh":"腊血","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-047-1554","kind":"word","text":"","form_ids":[],"reading":"la:k⁸ fa:m⁴","gloss_zh":"腊黄","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-048-0161","kind":"word","text":"","form_ids":[],"reading":"ljum² ɕek⁷","gloss_zh":"林显","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-048-0513","kind":"word","text":"","form_ids":[],"reading":"lju³ ha:i²","gloss_zh":"鲁海","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-048-0935","kind":"word","text":"","form_ids":[],"reading":"lu⁶ foŋ¹","gloss_zh":"鲁奉","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-048-1355","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ li²","gloss_zh":"略力","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-048-1706","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ ndok⁵","gloss_zh":"略朵","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-049-0233","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ ȵa:m⁴","gloss_zh":"略娘","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-049-0655","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ lən⁴","gloss_zh":"略伦","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-049-1005","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ mu⁵","gloss_zh":"略母","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-049-1355","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ sa:i³","gloss_zh":"略腮","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-049-1705","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ ma⁸","gloss_zh":"略麻","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-050-0157","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ ʔa:k⁷","gloss_zh":"略阿","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-050-0579","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ ljen²","gloss_zh":"略连","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-050-1282","kind":"word","text":"","form_ids":[],"reading":"ljok⁸ va:n⁴","gloss_zh":"略顽","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-050-1630","kind":"word","text":"","form_ids":[],"reading":"lui⁵ tən⁵","gloss_zh":"垒灯","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-051-0161","kind":"word","text":"","form_ids":[],"reading":"leŋ⁴","gloss_zh":"棱","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-051-0853","kind":"word","text":"","form_ids":[],"reading":"ljeŋ² hai¹","gloss_zh":"林海","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-052-0539","kind":"word","text":"","form_ids":[],"reading":"mon⁶ ȶən⁶","gloss_zh":"满紧","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-052-0890","kind":"word","text":"","form_ids":[],"reading":"mon⁶ tha:u³","gloss_zh":"满涛","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-052-1311","kind":"word","text":"","form_ids":[],"reading":"mjet⁸ mən²","gloss_zh":"灭门","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-052-1874","kind":"word","text":"","form_ids":[],"reading":"mu⁶ ɕot⁸","gloss_zh":"宙学","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-053-0321","kind":"word","text":"","form_ids":[],"reading":"mu⁶ khuŋ³","gloss_zh":"宙空","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-053-0666","kind":"word","text":"","form_ids":[],"reading":"mu⁶ mot⁸","gloss_zh":"宙木","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-053-1151","kind":"word","text":"","form_ids":[],"reading":"ʔbən¹ ti⁶","gloss_zh":"闷地","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-053-1566","kind":"word","text":"","form_ids":[],"reading":"ma⁴ va¹","gloss_zh":"麻挖","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-054-0536","kind":"word","text":"","form_ids":[],"reading":"ȵum² sən²","gloss_zh":"壬辰","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-054-0959","kind":"word","text":"","form_ids":[],"reading":"njem¹ ju⁵","gloss_zh":"念友","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-054-1380","kind":"word","text":"","form_ids":[],"reading":"ȵu² va³","gloss_zh":"牛哇","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-054-1730","kind":"word","text":"","form_ids":[],"reading":"ʔnui¹ joŋ²","gloss_zh":"内溶","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-055-0672","kind":"word","text":"","form_ids":[],"reading":"pho⁵ ha:n⁵","gloss_zh":"破喊","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-055-1437","kind":"word","text":"","form_ids":[],"reading":"pha⁵ ɕa:ŋ⁵","gloss_zh":"怕享","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-056-0508","kind":"word","text":"","form_ids":[],"reading":"ndju¹ khum³","gloss_zh":"茹空","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-056-1353","kind":"word","text":"","form_ids":[],"reading":"sa¹ poŋ²","gloss_zh":"散博","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-057-0574","kind":"word","text":"","form_ids":[],"reading":"so³ ha:ŋ¹","gloss_zh":"梭杭","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-057-0990","kind":"word","text":"","form_ids":[],"reading":"so³ sjen¹","gloss_zh":"梭线","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-057-1406","kind":"word","text":"","form_ids":[],"reading":"sja:ŋ¹ miŋ⁶","gloss_zh":"伤命","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-058-0144","kind":"word","text":"","form_ids":[],"reading":"sat⁶ sa:i¹","gloss_zh":"杀赛","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-058-0561","kind":"word","text":"","form_ids":[],"reading":"sa⁵ sja:ŋ¹","gloss_zh":"杀相","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-058-0977","kind":"word","text":"","form_ids":[],"reading":"sup⁸ pjən²","gloss_zh":"十平","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-059-0499","kind":"word","text":"","form_ids":[],"reading":"thjen¹ qa:ŋ¹","gloss_zh":"天罡","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-059-0915","kind":"word","text":"","form_ids":[],"reading":"thjen¹ jeŋ³","gloss_zh":"天烟","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-059-1332","kind":"word","text":"","form_ids":[],"reading":"then¹ qat⁷","gloss_zh":"天割","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-060-0141","kind":"word","text":"","form_ids":[],"reading":"thjen¹ joŋ⁶","gloss_zh":"天用","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-060-0627","kind":"word","text":"","form_ids":[],"reading":"thjen¹ fa:n³","gloss_zh":"天翻","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-060-1184","kind":"word","text":"","form_ids":[],"reading":"thjen¹ fa³","gloss_zh":"天花","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-060-1530","kind":"word","text":"","form_ids":[],"reading":"thjen¹ pa:k⁷ qa:i","gloss_zh":"天把盖","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-061-0146","kind":"word","text":"","form_ids":[],"reading":"tha:m¹ ȶu²","gloss_zh":"探菊","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-061-0569","kind":"word","text":"","form_ids":[],"reading":"tha:m¹ la:ŋ⁶","gloss_zh":"探浪","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-061-1275","kind":"word","text":"","form_ids":[],"reading":"va:ŋ⁶ tjen² ta:ŋ²","gloss_zh":"旺田堂","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-061-1841","kind":"word","text":"","form_ids":[],"reading":"ŋo⁴ fu⁵","gloss_zh":"鹅富","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-062-0291","kind":"word","text":"","form_ids":[],"reading":"ŋo⁴ qui⁵","gloss_zh":"鹅锤","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-062-0713","kind":"word","text":"","form_ids":[],"reading":"ŋo⁴ hu³","gloss_zh":"鹅呼","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-062-1206","kind":"word","text":"","form_ids":[],"reading":"ŋo⁴ fa⁴","gloss_zh":"鹅华","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-062-1486","kind":"word","text":"","form_ids":[],"reading":"ŋo⁴ ji²","gloss_zh":"鹅益","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-063-0219","kind":"word","text":"","form_ids":[],"reading":"va² ha:k⁸","gloss_zh":"袜哈","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-063-0635","kind":"word","text":"","form_ids":[],"reading":"vai⁶ fa:m⁴","gloss_zh":"伟黄","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-063-0982","kind":"word","text":"","form_ids":[],"reading":"van¹ tok⁸","gloss_zh":"万夺","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-063-1327","kind":"word","text":"","form_ids":[],"reading":"van¹ ȶa⁵ si²","gloss_zh":"万架习","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-064-0525","kind":"word","text":"","form_ids":[],"reading":"ɕot⁸ lu⁶","gloss_zh":"学鲁","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-064-1011","kind":"word","text":"","form_ids":[],"reading":"ɕiu³ ɕət⁷","gloss_zh":"休喜","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-064-1356","kind":"word","text":"","form_ids":[],"reading":"siu³ kwa:i⁰","gloss_zh":"休块","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-064-1631","kind":"word","text":"","form_ids":[],"reading":"si⁵ li¹","gloss_zh":"洗礼","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-065-0181","kind":"word","text":"","form_ids":[],"reading":"ɕi⁵ ɕuŋ²","gloss_zh":"喜雄","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-065-1086","kind":"word","text":"","form_ids":[],"reading":"ɕi⁵ ha:n⁵","gloss_zh":"喜散","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-065-1431","kind":"word","text":"","form_ids":[],"reading":"ɕən¹ fuŋ³","gloss_zh":"兴风","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-066-0531","kind":"word","text":"","form_ids":[],"reading":"ʔjən⁵ kon¹","gloss_zh":"引贯","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-066-1023","kind":"word","text":"","form_ids":[],"reading":"ʔjən⁵ thi⁴","gloss_zh":"引提","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-066-1444","kind":"word","text":"","form_ids":[],"reading":"ʔjən⁵ la²","gloss_zh":"引腊","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-066-1866","kind":"word","text":"","form_ids":[],"reading":"ʔjum⁵ hən²","gloss_zh":"拥恒","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-067-0471","kind":"word","text":"","form_ids":[],"reading":"ʔŋa¹ ɣi⁴","gloss_zh":"亚移","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-067-0962","kind":"word","text":"","form_ids":[],"reading":"ja:ŋ² lje⁶","gloss_zh":"洋列","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-067-1453","kind":"word","text":"","form_ids":[],"reading":"ja:ŋ² tsek⁸","gloss_zh":"洋折","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-067-1803","kind":"word","text":"","form_ids":[],"reading":"ja:ŋ² qa:u³","gloss_zh":"洋搞","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-068-0209","kind":"word","text":"","form_ids":[],"reading":"ja:ŋ² qhak⁷","gloss_zh":"洋卡","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-068-0696","kind":"word","text":"","form_ids":[],"reading":"nan² tok⁸","gloss_zh":"银夺","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-068-1042","kind":"word","text":"","form_ids":[],"reading":"jum¹ ja:ŋ²","gloss_zh":"阴阳","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-069-0498","kind":"word","text":"","form_ids":[],"reading":"tsek⁸ lje⁶","gloss_zh":"则列","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-069-0919","kind":"word","text":"","form_ids":[],"reading":"tsek⁸ tu⁴","gloss_zh":"则斗","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-069-1341","kind":"word","text":"","form_ids":[],"reading":"tsuŋ⁶ ja:ŋ²","gloss_zh":"忠洋","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-069-1692","kind":"word","text":"","form_ids":[],"reading":"tsɛm⁴","gloss_zh":"占","reading_status":"已对原页","input_ready":false}
+{"id":"CZ-W-070-0161","kind":"word","text":"","form_ids":[],"reading":"so² hoŋ⁵","gloss_zh":"作哄","reading_status":"已对原页","input_ready":false}
+{"id":"JP-T-211-0669-01","kind":"phrase","text":"󰀅","form_ids":["PS-000006"],"reading":null,"gloss_zh":"甲","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-0669-02","kind":"phrase","text":"󰀆","form_ids":["PS-000007"],"reading":null,"gloss_zh":"乙","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-0669-03","kind":"phrase","text":"󰀇","form_ids":["PS-000008"],"reading":"pjeŋ³","gloss_zh":"丙","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-211-0669-04","kind":"phrase","text":"󰀈","form_ids":["PS-000009"],"reading":null,"gloss_zh":"丁","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-0669-05","kind":"phrase","text":"󰀉","form_ids":["PS-000010"],"reading":null,"gloss_zh":"戊","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-0669-06","kind":"phrase","text":"󰀊","form_ids":["PS-000011"],"reading":null,"gloss_zh":"己","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-0669-07","kind":"phrase","text":"󰀋","form_ids":["PS-000012"],"reading":"qeŋ¹","gloss_zh":"庚","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-211-0669-08","kind":"phrase","text":"󰀌","form_ids":["PS-000013"],"reading":"ɕən¹","gloss_zh":"辛","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-211-0669-09","kind":"phrase","text":"󰀍","form_ids":["PS-000014"],"reading":null,"gloss_zh":"壬","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-0669-10","kind":"phrase","text":"󰀎","form_ids":["PS-000015"],"reading":null,"gloss_zh":"癸","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1023-01","kind":"phrase","text":"󰀏","form_ids":["PS-000016"],"reading":"ɕi³","gloss_zh":"子","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-211-1023-02","kind":"phrase","text":"󰀐","form_ids":["PS-000017"],"reading":null,"gloss_zh":"丑","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1023-03","kind":"phrase","text":"󰀑","form_ids":["PS-000018"],"reading":null,"gloss_zh":"寅","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1023-04","kind":"phrase","text":"󰀒","form_ids":["PS-000019"],"reading":"ma:u⁴","gloss_zh":"卯","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-211-1023-05","kind":"phrase","text":"󰀓","form_ids":["PS-000020"],"reading":null,"gloss_zh":"辰","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1023-06","kind":"phrase","text":"󰀔","form_ids":["PS-000021"],"reading":null,"gloss_zh":"巳","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1023-07","kind":"phrase","text":"󰀕","form_ids":["PS-000022"],"reading":"ŋo²","gloss_zh":"午","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-211-1023-08","kind":"phrase","text":"󰀖","form_ids":["PS-000023"],"reading":"mi⁶","gloss_zh":"未","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-211-1023-09","kind":"phrase","text":"󰀗","form_ids":["PS-000024"],"reading":null,"gloss_zh":"申","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1023-10","kind":"phrase","text":"󰀘","form_ids":["PS-000025"],"reading":null,"gloss_zh":"酉","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1023-11","kind":"phrase","text":"󰀙","form_ids":["PS-000026"],"reading":null,"gloss_zh":"戌","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1023-12","kind":"phrase","text":"󰀚","form_ids":["PS-000027"],"reading":null,"gloss_zh":"亥","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1377-01","kind":"phrase","text":"󰀧","form_ids":["PS-000040"],"reading":"ȶum¹","gloss_zh":"金","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1377-02","kind":"phrase","text":"󰀦","form_ids":["PS-000039"],"reading":"mok⁸","gloss_zh":"木","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1377-03","kind":"phrase","text":"󰀤","form_ids":["PS-000037"],"reading":"sui³","gloss_zh":"水","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1377-04","kind":"phrase","text":"󰀥","form_ids":["PS-000038"],"reading":"fa³","gloss_zh":"火","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1377-05","kind":"phrase","text":"󰀨","form_ids":["PS-000041"],"reading":"tu³","gloss_zh":"土","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1377-06","kind":"phrase","text":"󰁪","form_ids":["PS-000107"],"reading":"jum¹","gloss_zh":"阴","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1377-07","kind":"phrase","text":"󰁫","form_ids":["PS-000108"],"reading":"ja:ŋ²","gloss_zh":"阳","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1377-08","kind":"phrase","text":"󰁣","form_ids":["PS-000100"],"reading":"ȶət⁷","gloss_zh":"吉","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1377-09","kind":"phrase","text":"󰁢","form_ids":["PS-000099"],"reading":"ɕoŋ¹","gloss_zh":"凶","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1377-10","kind":"phrase","text":"󰂄","form_ids":["PS-000133"],"reading":"tsi⁶","gloss_zh":"忌","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-211-1732-01","kind":"phrase","text":"󰀩","form_ids":["PS-000042"],"reading":null,"gloss_zh":"贪","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1732-02","kind":"phrase","text":"󰀪","form_ids":["PS-000043"],"reading":null,"gloss_zh":"巨","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1732-03","kind":"phrase","text":"󰀫","form_ids":["PS-000044"],"reading":"ljok⁸","gloss_zh":"禄","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-211-1732-04","kind":"phrase","text":"󰀬","form_ids":["PS-000045"],"reading":"fan²","gloss_zh":"文","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-211-1732-05","kind":"phrase","text":"󰀭","form_ids":["PS-000046"],"reading":null,"gloss_zh":"廉","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1732-06","kind":"phrase","text":"󰀮","form_ids":["PS-000047"],"reading":null,"gloss_zh":"武","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1732-07","kind":"phrase","text":"󰀯","form_ids":["PS-000048"],"reading":null,"gloss_zh":"破","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1732-08","kind":"phrase","text":"󰀰","form_ids":["PS-000049"],"reading":null,"gloss_zh":"辅","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-211-1732-09","kind":"phrase","text":"󰀱","form_ids":["PS-000050"],"reading":null,"gloss_zh":"弼","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-212-0309-01","kind":"phrase","text":"󰀲","form_ids":["PS-000051"],"reading":"ȶen²","gloss_zh":"乾","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-0309-02","kind":"phrase","text":"󰀵","form_ids":["PS-000054"],"reading":"toi⁶","gloss_zh":"兑","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-0309-03","kind":"phrase","text":"󰀴","form_ids":["PS-000053"],"reading":"li²","gloss_zh":"离","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-0309-04","kind":"phrase","text":"󰀷","form_ids":["PS-000056"],"reading":"tsan⁵","gloss_zh":"震","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-0309-05","kind":"phrase","text":"󰀸","form_ids":["PS-000057"],"reading":"hən⁵","gloss_zh":"巽","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-0309-06","kind":"phrase","text":"󰀹","form_ids":["PS-000058"],"reading":"qha:m³","gloss_zh":"坎","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-0309-07","kind":"phrase","text":"󰀶","form_ids":["PS-000055"],"reading":"qan⁵","gloss_zh":"艮","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-0309-08","kind":"phrase","text":"󰀳","form_ids":["PS-000052"],"reading":"fən¹","gloss_zh":"坤","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-0664-01","kind":"phrase","text":"󰁡","form_ids":["PS-000098"],"reading":null,"gloss_zh":"第","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-212-0664-02","kind":"phrase","text":"󰀀","form_ids":["PS-000001"],"reading":"mbe¹","gloss_zh":"年","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-212-0664-03","kind":"phrase","text":"󰀁","form_ids":["PS-000002"],"reading":null,"gloss_zh":"月","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-212-0664-04","kind":"phrase","text":"󰀂","form_ids":["PS-000003"],"reading":null,"gloss_zh":"日","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-212-0664-05","kind":"phrase","text":"󰀃","form_ids":["PS-000004"],"reading":null,"gloss_zh":"时","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-212-0664-06","kind":"phrase","text":"󰀛","form_ids":["PS-000028"],"reading":null,"gloss_zh":"春","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-212-0664-07","kind":"phrase","text":"󰀜","form_ids":["PS-000029"],"reading":null,"gloss_zh":"夏","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-212-0664-08","kind":"phrase","text":"󰀝","form_ids":["PS-000030"],"reading":null,"gloss_zh":"秋","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-212-0664-09","kind":"phrase","text":"󰀞","form_ids":["PS-000031"],"reading":"toŋ¹","gloss_zh":"冬","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-212-1016-01","kind":"phrase","text":"󰀟","form_ids":["PS-000032"],"reading":"toŋ¹","gloss_zh":"东","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1016-02","kind":"phrase","text":"󰂨","form_ids":["PS-000169"],"reading":"se¹","gloss_zh":"西","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1016-03","kind":"phrase","text":"󰀠","form_ids":["PS-000033"],"reading":"na:m²","gloss_zh":"南","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1016-04","kind":"phrase","text":"󰀢","form_ids":["PS-000035"],"reading":"ba:k⁸","gloss_zh":"北","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1016-06","kind":"phrase","text":"󰀣","form_ids":["PS-000036"],"reading":"ta⁵","gloss_zh":"中","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1016-10","kind":"phrase","text":"󰀄","form_ids":["PS-000005"],"reading":"fa:ŋ¹","gloss_zh":"方","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-01","kind":"phrase","text":"󰀺","form_ids":["PS-000059"],"reading":"to²","gloss_zh":"一","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-02","kind":"phrase","text":"󰀻","form_ids":["PS-000060"],"reading":"ɣa²","gloss_zh":"二","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-03","kind":"phrase","text":"󰀼","form_ids":["PS-000061"],"reading":"ha:m¹","gloss_zh":"三","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-04","kind":"phrase","text":"󰀽","form_ids":["PS-000062"],"reading":"ɕi⁵","gloss_zh":"四","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-05","kind":"phrase","text":"󰀾","form_ids":["PS-000063"],"reading":"ŋo⁴","gloss_zh":"五","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-06","kind":"phrase","text":"󰀫","form_ids":["PS-000044"],"reading":"ljok⁸","gloss_zh":"六","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-07","kind":"phrase","text":"󰀿","form_ids":["PS-000064"],"reading":"ɕət⁷","gloss_zh":"七","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-08","kind":"phrase","text":"󰁀","form_ids":["PS-000065"],"reading":"pa:t⁷","gloss_zh":"八","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-09","kind":"phrase","text":"󰁁","form_ids":["PS-000066"],"reading":"ȶu³","gloss_zh":"九","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1373-10","kind":"phrase","text":"󰁂","form_ids":["PS-000067"],"reading":"sup⁸","gloss_zh":"十","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1583-01","kind":"word","text":"󰁃","form_ids":["PS-000068"],"reading":"sup⁸ ʔjət⁷","gloss_zh":"十一","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-212-1583-02","kind":"word","text":"󰁄","form_ids":["PS-000069"],"reading":"sup⁸ ȵi⁶","gloss_zh":"十二","reading_status":"已对原页","input_ready":true}
+{"id":"JP-T-213-0369-01","kind":"word","text":"󰁅","form_ids":["PS-000070"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"角木蛟","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-0369-02","kind":"word","text":"󰁆","form_ids":["PS-000071"],"reading":null,"gloss_zh":"亢金龙","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-0369-03","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"氐土貉","reading_status":"见原页音栏","input_ready":false}
+{"id":"JP-T-213-0369-04","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"房日兔","reading_status":"见原页音栏","input_ready":false}
+{"id":"JP-T-213-0583-01","kind":"word","text":"󰁉","form_ids":["PS-000074"],"reading":null,"gloss_zh":"心月狐","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-0583-02","kind":"word","text":"󰁊","form_ids":["PS-000075"],"reading":null,"gloss_zh":"尾火虎","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-0583-03","kind":"word","text":"󰁋","form_ids":["PS-000076"],"reading":null,"gloss_zh":"箕水豹","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-0583-04","kind":"word","text":"󰁌","form_ids":["PS-000077"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"奎木狼","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-0795-01","kind":"word","text":"󰁍","form_ids":["PS-000078"],"reading":null,"gloss_zh":"娄金狗","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-0795-02","kind":"word","text":"󰁎","form_ids":["PS-000079"],"reading":"ȵwet⁸ thu³ ti⁶","gloss_zh":"胃土雉","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-0795-03","kind":"word","text":"󰁏","form_ids":["PS-000080"],"reading":null,"gloss_zh":"昴日鸡","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-0795-04","kind":"word","text":"󰁐","form_ids":["PS-000081"],"reading":null,"gloss_zh":"毕月乌","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-1007-01","kind":"word","text":"󰁑","form_ids":["PS-000082"],"reading":null,"gloss_zh":"觜火猴","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-1007-02","kind":"word","text":"󰁒","form_ids":["PS-000083"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"参水猿","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-1007-03","kind":"word","text":"󰁓","form_ids":["PS-000084"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"井木犴","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-1007-04","kind":"word","text":"󰁔","form_ids":["PS-000085"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"鬼金羊","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-1221-01","kind":"word","text":"󰁕","form_ids":["PS-000086"],"reading":null,"gloss_zh":"柳土獐","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-1221-02","kind":"word","text":"󰁖","form_ids":["PS-000087"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"星日马","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-1221-03","kind":"word","text":"󰁗","form_ids":["PS-000088"],"reading":null,"gloss_zh":"张月鹿","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-1221-04","kind":"word","text":"󰁘","form_ids":["PS-000089"],"reading":null,"gloss_zh":"翼火蛇","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-1431-01","kind":"word","text":"󰁙","form_ids":["PS-000090"],"reading":null,"gloss_zh":"轸水蚓","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-1431-02","kind":"word","text":"󰁚","form_ids":["PS-000091"],"reading":null,"gloss_zh":"斗木蟹","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-1431-03","kind":"word","text":"󰁛","form_ids":["PS-000092"],"reading":null,"gloss_zh":"牛金牛","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-1431-04","kind":"word","text":"󰁜","form_ids":["PS-000093"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"女土蝠","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-1646-01","kind":"word","text":"󰁝","form_ids":["PS-000094"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"虚日鼠","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-1646-02","kind":"word","text":"󰁞","form_ids":["PS-000095"],"reading":"khui¹ mok⁸ la:ŋ²","gloss_zh":"危月燕","reading_status":"印行注音比对","input_ready":true}
+{"id":"JP-T-213-1646-03","kind":"word","text":"󰁟","form_ids":["PS-000096"],"reading":null,"gloss_zh":"室火猪","reading_status":"见原页音栏","input_ready":true}
+{"id":"JP-T-213-1646-04","kind":"word","text":"□","form_ids":[null],"reading":null,"gloss_zh":"壁水貐","reading_status":"见原页音栏","input_ready":false}
+{"id":"CZ-T-081-0435-01-02","kind":"phrase","text":"󰀛󰀜","form_ids":["PS-000028","PS-000029"],"reading":"sən¹ ja³","gloss_zh":"春夏","reading_status":"verified","input_ready":true}
+{"id":"CZ-T-081-0435-01-03","kind":"phrase","text":"󰀛󰀜󰀝","form_ids":["PS-000028","PS-000029","PS-000030"],"reading":"sən¹ ja³ ɕu¹","gloss_zh":"春夏秋","reading_status":"verified","input_ready":true}
+{"id":"CZ-T-081-0435-01-04","kind":"phrase","text":"󰀛󰀜󰀝󰀞","form_ids":["PS-000028","PS-000029","PS-000030","PS-000031"],"reading":"sən¹ ja³ ɕu¹ toŋ¹","gloss_zh":"春夏秋冬","reading_status":"verified","input_ready":true}
+{"id":"CZ-T-081-0435-02-03","kind":"phrase","text":"󰀜󰀝","form_ids":["PS-000029","PS-000030"],"reading":"ja³ ɕu¹","gloss_zh":"夏秋","reading_status":"verified","input_ready":true}
+{"id":"CZ-T-081-0435-02-04","kind":"phrase","text":"󰀜󰀝󰀞","form_ids":["PS-000029","PS-000030","PS-000031"],"reading":"ja³ ɕu¹ toŋ¹","gloss_zh":"夏秋冬","reading_status":"verified","input_ready":true}
+{"id":"CZ-T-081-0435-03-04","kind":"phrase","text":"󰀝󰀞","form_ids":["PS-000030","PS-000031"],"reading":"ɕu¹ toŋ¹","gloss_zh":"秋冬","reading_status":"verified","input_ready":true}

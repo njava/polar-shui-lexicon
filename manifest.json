@@ -1,0 +1,41 @@
+{
+  "name": "polar-shui-lexicon",
+  "version": "1.0.0",
+  "font_encoding": "Polar-shui 3.0",
+  "font_dependency": {
+    "repository": "https://github.com/njava/polar-shui",
+    "revision": "f3d89979f35251da3407a45abca6ea9ac170fe0e4f970e06c9c44eac5defd612",
+    "stylesheet_url": "https://cdn.jsdelivr.net/gh/njava/polar-shui@f3d89979f35251da3407a45abca6ea9ac170fe0e4f970e06c9c44eac5defd612/fonts.css",
+    "woff2_url": "https://cdn.jsdelivr.net/gh/njava/polar-shui@f3d89979f35251da3407a45abca6ea9ac170fe0e4f970e06c9c44eac5defd612/fonts/Polar-shui.woff2",
+    "ttf_url": "https://raw.githubusercontent.com/njava/polar-shui/f3d89979f35251da3407a45abca6ea9ac170fe0e4f970e06c9c44eac5defd612/fonts/Polar-shui.ttf",
+    "encoding_url": "https://raw.githubusercontent.com/njava/polar-shui/f3d89979f35251da3407a45abca6ea9ac170fe0e4f970e06c9c44eac5defd612/encoding.tsv",
+    "encoding_sha256": "bf4ef4721635cb1f93a0cfab77c59a5a8b31434b76a7ba81ed8da0e5f37bac0f"
+  },
+  "format": "UTF-8 JSON Lines",
+  "counts": {
+    "characters": 1835,
+    "headwords": 471,
+    "terms": 818,
+    "sentences": 4680,
+    "chinese-sui": 11675,
+    "dialects": 10057,
+    "spellings": 104,
+    "spellings-wiki": 303
+  },
+  "wsf_aliases": 471,
+  "field_kinds": {
+    "word": 9991,
+    "phrase": 21,
+    "sentence": 45
+  },
+  "chinese_sui_review": {
+    "draft": 2701,
+    "needs_review": 8892,
+    "verified": 82
+  },
+  "sentence_translations": 4,
+  "input_ready": {
+    "terms": 566,
+    "sentences": 2962
+  }
+}
